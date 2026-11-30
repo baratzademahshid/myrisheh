@@ -21,13 +21,16 @@ section{padding:6rem 0}
 .line{width:3.5rem;height:1px;background:var(--gold);margin:1.6rem auto}
 .eyebrow{font-size:.8rem;letter-spacing:.25em;color:#9b7a2f;font-weight:400}
 /* hero */
-.hero{min-height:100svh;display:flex;align-items:center;text-align:center;color:#fff;position:relative;background:linear-gradient(rgba(20,10,25,.35),rgba(20,10,25,.55)),url(field.jpg) center/cover no-repeat}
+.hero{min-height:100svh;display:flex;align-items:center;text-align:center;color:var(--cream);position:relative;overflow:hidden;background:var(--plum)}
+.hero::before{content:"";position:absolute;inset:-20px;background:url(field.jpg) center/cover no-repeat;filter:blur(6px) saturate(.9)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(46,21,56,.45),rgba(46,21,56,.7))}
+.hero .wrap,.hero .cue{position:relative;z-index:1}
 .hero .ill{width:4.2rem;margin:0 auto 1.4rem;display:block;filter:drop-shadow(0 2px 8px rgba(0,0,0,.35))}
-.hero h1{font-family:Vazirmatn,sans-serif;font-weight:500;font-size:clamp(4rem,18vw,7rem);text-shadow:0 2px 20px rgba(0,0,0,.35)}
-.hero .t{font-family:Vazirmatn,sans-serif;font-weight:500;font-size:clamp(1.4rem,5vw,2rem);margin-top:.2rem}
+.hero h1{font-size:clamp(4.5rem,22vw,8rem);font-weight:600}
+.hero .t{font-family:'Markazi Text',serif;font-size:clamp(1.7rem,6vw,2.4rem);color:var(--gold)}
 .hero p.s{font-weight:400;font-size:clamp(1.05rem,3.6vw,1.35rem);opacity:.95}
-.hero .line{background:#fff;opacity:.6}
-.hero .cue{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);font-size:.75rem;letter-spacing:.2em;opacity:.6}
+
+.hero .cue{position:absolute!important;bottom:2rem;left:50%;transform:translateX(-50%);font-size:.75rem;letter-spacing:.2em;opacity:.6}
 /* story */
 .story{text-align:center}
 .story h2{font-size:clamp(2.4rem,9vw,3.6rem);color:var(--plum)}
@@ -83,7 +86,6 @@ footer small{display:block;margin-top:2rem;opacity:.5;font-size:.75rem}
 <body>
 <section class="hero">
 <div class="wrap">
-<img class="ill" src="crocus.png" alt="">
 <h1>ریشه</h1>
 <p class="t">زعفران تک‌خاستگاه</p>
 <div class="line"></div>
