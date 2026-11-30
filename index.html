@@ -13,20 +13,20 @@
 :root{--cream:#F7F1E6;--plum:#2E1538;--plum2:#4A2559;--red:#A8231B;--gold:#C9A24A;--lav:#E6DDF0;--ink:#3A2442}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Vazirmatn,sans-serif;font-weight:300;background:var(--cream);color:var(--ink);font-size:1.05rem;line-height:2;
-background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cpath d='M40 4l8 28 28 8-28 8-8 28-8-28-28-8 28-8z' fill='none' stroke='%232E1538' stroke-opacity='.04'/%3E%3C/svg%3E")}
+body{font-family:Vazirmatn,sans-serif;font-weight:300;background:var(--cream);color:var(--ink);font-size:1.05rem;line-height:2}
 h1,h2,h3,.serif{font-family:'Markazi Text',serif;font-weight:500;line-height:1.25}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:40rem;margin:auto;padding:0 1.5rem}
 section{padding:6rem 0}
 .line{width:3.5rem;height:1px;background:var(--gold);margin:1.6rem auto}
-.eyebrow{font-size:.8rem;letter-spacing:.25em;color:var(--gold);font-weight:400}
+.eyebrow{font-size:.8rem;letter-spacing:.25em;color:#9b7a2f;font-weight:400}
 /* hero */
-.hero{min-height:100svh;display:flex;align-items:center;text-align:center;background:var(--plum);color:var(--cream);position:relative}
-.hero svg{width:4.5rem;margin:0 auto 2rem;display:block}
-.hero h1{font-size:clamp(4.5rem,22vw,8rem);font-weight:600}
-.hero .t{font-family:'Markazi Text',serif;font-size:clamp(1.7rem,6vw,2.4rem);color:var(--gold)}
-.hero p.s{font-weight:300;opacity:.85;margin-top:.4rem}
+.hero{min-height:100svh;display:flex;align-items:center;text-align:center;color:#fff;position:relative;background:linear-gradient(rgba(20,10,25,.35),rgba(20,10,25,.55)),url(field.jpg) center/cover no-repeat}
+.hero .ill{width:4.2rem;margin:0 auto 1.4rem;display:block;filter:drop-shadow(0 2px 8px rgba(0,0,0,.35))}
+.hero h1{font-family:Vazirmatn,sans-serif;font-weight:500;font-size:clamp(4rem,18vw,7rem);text-shadow:0 2px 20px rgba(0,0,0,.35)}
+.hero .t{font-family:Vazirmatn,sans-serif;font-weight:500;font-size:clamp(1.4rem,5vw,2rem);margin-top:.2rem}
+.hero p.s{font-weight:400;font-size:clamp(1.05rem,3.6vw,1.35rem);opacity:.95}
+.hero .line{background:#fff;opacity:.6}
 .hero .cue{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);font-size:.75rem;letter-spacing:.2em;opacity:.6}
 /* story */
 .story{text-align:center}
@@ -41,26 +41,34 @@ section{padding:6rem 0}
 .v h3{font-size:1.9rem;color:var(--plum)}
 .v p{color:#5d4a66}
 /* waitlist */
-.wait{background:var(--plum);color:var(--cream);text-align:center}
+.wait{background:#EFE3CF;color:var(--plum);text-align:center}
+.wait .ill{width:5.5rem;margin:0 auto 1.2rem;display:block}
 .wait h2{font-size:clamp(2.2rem,8vw,3.2rem)}
-form{display:flex;flex-direction:column;gap:.8rem;max-width:24rem;margin:2.2rem auto 1rem}
-input{font:inherit;font-weight:400;padding:1rem;border:1px solid rgba(201,162,74,.5);background:transparent;color:var(--cream);text-align:center;border-radius:2px}
-input::placeholder{color:rgba(247,241,230,.55)}
+form{display:flex;gap:.5rem;max-width:22rem;margin:2rem auto 1rem;flex-wrap:wrap;justify-content:center}
+input{flex:1 1 12rem;font:inherit;font-weight:400;padding:.7rem 1rem;border:1px solid rgba(46,21,56,.25);background:#fff;color:var(--plum);text-align:center;border-radius:2px}
+input::placeholder{color:rgba(46,21,56,.45)}
 input:focus{outline:none;border-color:var(--gold)}
-button{font-family:'Markazi Text',serif;font-size:1.7rem;padding:.45rem;border:0;background:var(--red);color:var(--cream);cursor:pointer;border-radius:2px;transition:background .3s}
+button{font-family:Vazirmatn,sans-serif;font-size:.95rem;font-weight:500;padding:.7rem 1.6rem;border:0;background:var(--red);color:var(--cream);cursor:pointer;border-radius:2px;transition:background .3s}
 button:hover{background:#8d1c15}
 .note{font-size:.9rem;opacity:.7}
-#ok{display:none;font-family:'Markazi Text',serif;font-size:1.6rem;color:var(--gold);margin:2rem 0}
+#ok{display:none;font-family:'Markazi Text',serif;font-size:1.6rem;color:var(--red);margin:2rem 0}
 /* quotes */
-.quotes{background:var(--lav)}
-.quotes h2{text-align:center;font-size:2.4rem;color:var(--plum);margin-bottom:2.5rem}
-blockquote{text-align:center;padding:2.2rem 0;border-bottom:1px solid rgba(46,21,56,.12)}
-blockquote:last-child{border:0}
-blockquote q{quotes:none;display:block;font-family:'Markazi Text',serif;font-size:clamp(1.7rem,6vw,2.2rem);color:var(--plum);line-height:1.5}
-blockquote q.en{font-family:'Cormorant Garamond',serif;font-style:italic;direction:ltr;font-size:clamp(1.4rem,5vw,1.8rem)}
-cite{display:block;margin-top:.8rem;font-style:normal;font-size:.85rem;color:#6d5a77}
-cite b{color:var(--red);font-weight:500}
-cite.en{direction:ltr;font-family:'Cormorant Garamond',serif;font-size:1rem}
+.quotes{background:#FCFAF7;text-align:center}
+.car{overflow:hidden}
+.track{display:flex;transition:transform .6s ease}
+.slide{min-width:100%;padding:0 .5rem}
+.who{font-family:Vazirmatn,sans-serif;font-size:1rem;letter-spacing:.08em;color:#3b3236}
+.src{font-family:Vazirmatn,sans-serif;font-size:.8rem;color:#6d6266;margin-bottom:1.4rem}
+.slide q{quotes:none;display:block;font-family:'Markazi Text',serif;font-size:clamp(2rem,7vw,3rem);line-height:1.35;color:#2a2326}
+.slide.en{direction:ltr}
+.slide.en .who,.slide.en .src{text-transform:uppercase;font-family:'Cormorant Garamond',serif;font-style:normal}
+.slide.en q{font-family:'Cormorant Garamond',serif;font-style:normal;font-weight:500}
+.ctrl{display:flex;align-items:center;justify-content:center;gap:1.2rem;margin-top:2.2rem;direction:ltr}
+.ctrl button{background:none;color:#3b3236;font-size:1.3rem;padding:.2rem .5rem}
+.ctrl button:hover{background:none;opacity:.6}
+.dots{display:flex;gap:.45rem}
+.dots i{width:.55rem;height:.55rem;border-radius:1rem;background:#cfc8ca;transition:all .3s;cursor:pointer}
+.dots i.on{width:2.6rem;background:#2a2326}
 /* footer */
 footer{text-align:center;padding:4rem 1.5rem 3rem}
 footer .tag{font-family:'Markazi Text',serif;font-size:1.8rem;color:var(--plum)}
@@ -75,7 +83,7 @@ footer small{display:block;margin-top:2rem;opacity:.5;font-size:.75rem}
 <body>
 <section class="hero">
 <div class="wrap">
-<svg viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke-linecap="round"><path d="M50 95V56" stroke="#C9A24A" stroke-width="1.5"/><path d="M50 56C30 46 29 22 50 9C71 22 70 46 50 56Z" stroke="#E6DDF0" stroke-opacity=".5" stroke-width="1.2"/><path d="M50 56L39 24M50 56V18M50 56L61 24" stroke="#A8231B" stroke-width="2.5"/></g></svg>
+<img class="ill" src="crocus.png" alt="">
 <h1>ریشه</h1>
 <p class="t">زعفران تک‌خاستگاه</p>
 <div class="line"></div>
@@ -100,6 +108,7 @@ footer small{display:block;margin-top:2rem;opacity:.5;font-size:.75rem}
 </div></section>
 
 <section class="wait" id="join"><div class="wrap reveal">
+<img class="ill" src="crocus.png" alt="">
 <p class="eyebrow">برداشت ۱۴۰۵</p>
 <h2>اولین کسی باش که ریشه به او می‌رسد.</h2>
 <!-- FORM_ACTION: Google Form formResponse URL + entry.XXXX name -->
@@ -111,12 +120,14 @@ footer small{display:block;margin-top:2rem;opacity:.5;font-size:.75rem}
 <p class="note">اعضای لیست اولین کسانی هستند که برداشت امسال به آنها می‌رسد.</p>
 </div></section>
 
-<section class="quotes"><div class="wrap">
-<h2 class="reveal">سخن‌ها</h2>
-<blockquote class="reveal"><q>بهترینش زعفرانی است که تر و تازه و خوش‌رنگ و دارای بوی تند و خوش باشد.</q><cite><b>ابن‌سینا</b> · قانون · سدهٔ پنجم هجری</cite></blockquote>
-<blockquote class="reveal"><q>خنده بوی زعفران وصل داد.</q><cite><b>رومی</b> · مثنوی · سدهٔ هفتم هجری</cite></blockquote>
-<blockquote class="reveal"><q class="en">Dawn the saffron-robed was spreading over all the earth.</q><cite class="en"><b>Homer</b> · The Iliad</cite></blockquote>
-<blockquote class="reveal"><q class="en">I must have saffron to colour the warden pies.</q><cite class="en"><b>Shakespeare</b> · The Winter's Tale, Act IV</cite></blockquote>
+<section class="quotes"><div class="wrap reveal">
+<div class="car"><div class="track" id="tr">
+<div class="slide"><p class="who">ابن‌سینا</p><p class="src">قانون · سدهٔ پنجم هجری</p><q>«بهترینش زعفرانی است که تر و تازه و خوش‌رنگ و دارای بوی تند و خوش باشد.»</q></div>
+<div class="slide"><p class="who">رومی</p><p class="src">مثنوی · سدهٔ هفتم هجری</p><q>«خنده بوی زعفران وصل داد.»</q></div>
+<div class="slide en"><p class="who">Homer</p><p class="src">The Iliad</p><q>"Dawn the saffron-robed was spreading over all the earth."</q></div>
+<div class="slide en"><p class="who">Shakespeare</p><p class="src">The Winter's Tale · Act IV</p><q>"I must have saffron to colour the warden pies."</q></div>
+</div></div>
+<div class="ctrl"><button id="pv" aria-label="قبلی">‹</button><div class="dots" id="dt"></div><button id="nx" aria-label="بعدی">›</button></div>
 </div></section>
 
 <footer>
@@ -130,6 +141,11 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const f=e.target;if(f.action.includes('FORM_ACTION'))return;
 fetch(f.action,{method:'POST',mode:'no-cors',body:new FormData(f)}).finally(()=>{f.style.display='none';document.getElementById('ok').style.display='block'})});
+(function(){const tr=document.getElementById('tr'),n=tr.children.length,dt=document.getElementById('dt');let i=0,t;
+for(let k=0;k<n;k++){const d=document.createElement('i');d.onclick=()=>go(k);dt.appendChild(d)}
+function go(k){i=(k+n)%n;tr.style.transform='translateX('+(i*100)+'%)';[...dt.children].forEach((d,j)=>d.classList.toggle('on',j==i));clearInterval(t);t=setInterval(()=>go(i+1),6000)}
+document.getElementById('nx').onclick=()=>go(i+1);document.getElementById('pv').onclick=()=>go(i-1);
+let x0;tr.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});tr.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)go(i+(dx>0?1:-1))});go(0)})();
 </script>
 </body>
 </html>
