@@ -27,7 +27,7 @@ section{padding:6rem 0}
 .hero .wrap,.hero .cue{position:relative;z-index:1}
 .hero .ill{width:4.2rem;margin:0 auto 1.4rem;display:block;filter:drop-shadow(0 2px 8px rgba(0,0,0,.35))}
 .hero h1{font-size:clamp(4.5rem,22vw,8rem);font-weight:600}
-.hero .t{font-family:'Markazi Text',serif;font-size:clamp(1.7rem,6vw,2.4rem);color:var(--red);text-shadow:0 1px 12px rgba(255,255,255,.25)}
+.hero .t{font-family:'Markazi Text',serif;font-size:clamp(1.7rem,6vw,2.4rem);color:#fff}
 .hero p.s{font-weight:400;font-size:clamp(1.05rem,3.6vw,1.35rem);opacity:.95}
 
 .hero .cue{position:absolute!important;bottom:2rem;left:50%;transform:translateX(-50%);font-size:.75rem;letter-spacing:.2em;opacity:.6}
@@ -58,7 +58,7 @@ button:hover{background:#8d1c15}
 .note{font-size:.9rem;opacity:.7}
 #ok{display:none;font-family:'Markazi Text',serif;font-size:1.6rem;color:var(--red);margin:2rem 0}
 /* quotes */
-.quotes{background:var(--cream);text-align:center}
+.quotes{background:#fff;text-align:center}
 .car{overflow:hidden}
 .track{display:flex;transition:transform .6s ease}
 .slide{min-width:100%;padding:0 .5rem}
@@ -78,7 +78,7 @@ button:hover{background:#8d1c15}
 footer{text-align:center;padding:4rem 1.5rem 3rem}
 footer .tag{font-family:'Markazi Text',serif;font-size:1.8rem;color:var(--plum)}
 footer nav{display:flex;flex-wrap:wrap;gap:1.4rem;justify-content:center;margin-top:1.4rem;font-size:.9rem;direction:ltr}
-footer nav a{border-bottom:1px solid var(--gold);padding-bottom:2px}
+footer nav a{display:inline-flex;width:2.6rem;height:2.6rem;align-items:center;justify-content:center;border:1px solid rgba(46,21,56,.25);border-radius:50%;color:var(--plum);transition:all .3s}footer nav a:hover{background:var(--red);border-color:var(--red);color:#fff}
 footer small{display:block;margin-top:2rem;opacity:.5;font-size:.75rem}
 .reveal{opacity:0;transform:translateY(16px);transition:opacity 1s,transform 1s}
 .reveal.in{opacity:1;transform:none}
@@ -91,7 +91,6 @@ footer small{display:block;margin-top:2rem;opacity:.5;font-size:.75rem}
 <div class="wrap">
 <h1>ریشه</h1>
 <p class="t">زعفران تک‌خاستگاه</p>
-<div class="line"></div>
 <p class="s">از یک مزرعه در قلب ایران</p>
 <p class="s">چیده‌شده در پاییز ۱۴۰۵</p>
 </div>
@@ -99,7 +98,7 @@ footer small{display:block;margin-top:2rem;opacity:.5;font-size:.75rem}
 </section>
 
 <section class="story"><div class="wrap reveal">
-<h2>ما در ایران ریشه داریم.</h2>
+<h2>ما در ایران <span style="color:var(--red)">ریشه</span> داریم</h2>
 <div class="line"></div>
 <p>سرزمینی که از دیرباز زعفران را به همه نقاط جهان شناسانده و زعفران بخشی از میراث فرهنگی زنده آن است. در ریشه با وفاداری به همین اصالت می‌خواهیم این ادویه شگفت‌انگیز را به شکلی که در خور آن است بیان کنیم.</p>
 </div></section>
@@ -117,7 +116,7 @@ footer small{display:block;margin-top:2rem;opacity:.5;font-size:.75rem}
 <section class="wait" id="join"><div class="wrap reveal">
 <img class="ill" src="crocus.png" alt="">
 <p class="eyebrow">برداشت ۱۴۰۵</p>
-<h2>ریشه، اول به دست تو برسد.</h2>
+<h2>ریشه، اول به دست تو می‌رسد</h2>
 <!-- FORM_ACTION: Google Form formResponse URL + entry.XXXX name -->
 <form id="f" action="FORM_ACTION" method="POST">
 <input name="entry.FIELD" required placeholder="ایمیل یا شماره" aria-label="ایمیل یا شماره">
@@ -140,7 +139,7 @@ footer small{display:block;margin-top:2rem;opacity:.5;font-size:.75rem}
 <footer>
 <p class="tag">ریشه، از دیرباز برای زندگی امروز</p>
 <p>زعفران تک‌خاستگاه</p>
-<nav><a href="https://instagram.com/myrisheh" target="_blank" rel="noopener">Instagram</a><a href="mailto:rishehsaffron@gmail.com">rishehsaffron@gmail.com</a><a href="https://myrisheh.com">myrisheh.com</a></nav>
+<nav><a href="https://instagram.com/myrisheh" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a><a href="mailto:rishehsaffron@gmail.com" aria-label="Email" title="rishehsaffron@gmail.com"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a><a href="https://myrisheh.com" aria-label="Website" title="myrisheh.com"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></a></nav>
 <small>© ۱۴۰۵ ریشه</small>
 </footer>
 <script>
