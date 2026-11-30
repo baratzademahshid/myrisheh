@@ -35,7 +35,8 @@ section{padding:6rem 0}
 /* values */
 .values{border-top:1px solid rgba(46,21,56,.12)}
 .values h2{text-align:center;font-size:2.4rem;color:var(--plum);margin-bottom:3rem}
-.v{display:grid;grid-template-columns:3rem 1fr;gap:1rem;padding:1.8rem 0;border-bottom:1px solid rgba(46,21,56,.1)}
+.v{display:grid;grid-template-columns:1fr;justify-items:center;text-align:center;gap:.6rem;padding:2.4rem 0;border-bottom:1px solid rgba(46,21,56,.1)}
+.v img{width:6.5rem;height:6.5rem;object-fit:contain}
 .v .n{font-family:'Markazi Text',serif;font-size:2rem;color:var(--gold);line-height:1}
 .v h3{font-size:1.9rem;color:var(--plum)}
 .v p{color:#5d4a66}
@@ -66,6 +67,7 @@ footer .tag{font-family:'Markazi Text',serif;font-size:1.8rem;color:var(--plum)}
 footer nav{display:flex;flex-wrap:wrap;gap:1.4rem;justify-content:center;margin-top:1.4rem;font-size:.9rem;direction:ltr}
 footer nav a{border-bottom:1px solid var(--gold);padding-bottom:2px}
 footer small{display:block;margin-top:2rem;opacity:.5;font-size:.75rem}
+@media(min-width:720px){.v{grid-template-columns:8rem 1fr;justify-items:start;text-align:right;gap:2rem}.v img{justify-self:center}}
 .reveal{opacity:0;transform:translateY(16px);transition:opacity 1s,transform 1s}
 .reveal.in{opacity:1;transform:none}
 </style>
@@ -91,10 +93,10 @@ footer small{display:block;margin-top:2rem;opacity:.5;font-size:.75rem}
 
 <section class="values"><div class="wrap">
 <h2 class="reveal">ارزش‌های ریشه</h2>
-<div class="v reveal"><span class="n">۱</span><div><h3>کیفیت پریمیوم</h3><p>از مرغوب‌ترین بخش کلاله‌ی زعفران، با گزینشی دقیق بر پایه‌ی طول رشته و قدرت رنگ‌دهی. اصالت و کیفیت هر محصول با آزمون آزمایشگاهی سنجیده می‌شود، و هیچ دو درجه‌ی کیفی‌ای با هم مخلوط نمی‌شوند.</p></div></div>
-<div class="v reveal"><span class="n">۲</span><div><h3>چیده‌شده با دست</h3><p>گل‌ها در سپیده‌دم با دست چیده می‌شوند و رشته‌ها با دقت و ظرافت، باز هم با دست، پاک می‌شوند. از برداشت تا آماده‌سازی، هر مرحله با رعایت جزئیات و بی‌هیچ میان‌بری انجام می‌شود.</p></div></div>
-<div class="v reveal"><span class="n">۳</span><div><h3>تک‌خاستگاه</h3><p>چیده‌شده از یک مزرعه در قلب ایران، و فقط از برداشت پاییز ۱۴۰۵.</p></div></div>
-<div class="v reveal"><span class="n">۴</span><div><h3>میراثی زنده</h3><p>هدیه‌ای که یادآور آیین کهن ایران است، و محصولی که در آشپزی ایرانی نقشی کلیدی دارد.</p></div></div>
+<div class="v reveal"><img src="crown.png" alt="" loading="lazy"><div><h3>کیفیت پریمیوم</h3><p>از مرغوب‌ترین بخش کلاله‌ی زعفران، با گزینشی دقیق بر پایه‌ی طول رشته و قدرت رنگ‌دهی. اصالت و کیفیت هر محصول با آزمون آزمایشگاهی سنجیده می‌شود، و هیچ دو درجه‌ی کیفی‌ای با هم مخلوط نمی‌شوند.</p></div></div>
+<div class="v reveal"><img src="hand.png" alt="" loading="lazy"><div><h3>چیده‌شده با دست</h3><p>گل‌ها در سپیده‌دم با دست چیده می‌شوند و رشته‌ها با دقت و ظرافت، باز هم با دست، پاک می‌شوند. از برداشت تا آماده‌سازی، هر مرحله با رعایت جزئیات و بی‌هیچ میان‌بری انجام می‌شود.</p></div></div>
+<div class="v reveal"><img src="flower.png" alt="" loading="lazy"><div><h3>تک‌خاستگاه</h3><p>چیده‌شده از یک مزرعه در قلب ایران، و فقط از برداشت پاییز ۱۴۰۵.</p></div></div>
+<div class="v reveal"><img src="threads.png" alt="" loading="lazy"><div><h3>میراثی زنده</h3><p>هدیه‌ای که یادآور آیین کهن ایران است، و محصولی که در آشپزی ایرانی نقشی کلیدی دارد.</p></div></div>
 </div></section>
 
 <section class="wait" id="join"><div class="wrap reveal">
