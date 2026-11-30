@@ -22,12 +22,12 @@ section{padding:6rem 0}
 .eyebrow{font-size:.8rem;letter-spacing:.25em;color:#9b7a2f;font-weight:400}
 /* hero */
 .hero{min-height:100svh;display:flex;align-items:center;text-align:center;color:var(--cream);position:relative;overflow:hidden;background:var(--plum)}
-.hero::before{content:"";position:absolute;inset:-20px;background:url(field.jpg) center/cover no-repeat;filter:blur(1.5px)}
+.hero::before{content:"";position:absolute;inset:0;background:url(field.jpg) center top/cover no-repeat}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(46,21,56,.15),rgba(46,21,56,.5))}
 .hero .wrap,.hero .cue{position:relative;z-index:1}
 .hero .ill{width:4.2rem;margin:0 auto 1.4rem;display:block;filter:drop-shadow(0 2px 8px rgba(0,0,0,.35))}
 .hero h1{font-size:clamp(4.5rem,22vw,8rem);font-weight:600}
-.hero .t{font-family:'Markazi Text',serif;font-size:clamp(1.7rem,6vw,2.4rem);color:var(--gold)}
+.hero .t{font-family:'Markazi Text',serif;font-size:clamp(1.7rem,6vw,2.4rem);color:var(--red);text-shadow:0 1px 12px rgba(255,255,255,.25)}
 .hero p.s{font-weight:400;font-size:clamp(1.05rem,3.6vw,1.35rem);opacity:.95}
 
 .hero .cue{position:absolute!important;bottom:2rem;left:50%;transform:translateX(-50%);font-size:.75rem;letter-spacing:.2em;opacity:.6}
@@ -38,14 +38,14 @@ section{padding:6rem 0}
 /* values */
 .values{background:#fff}
 .values h2{text-align:center;font-size:2.4rem;color:var(--plum);margin-bottom:3rem}
-.vals{display:grid;grid-template-columns:1fr;gap:3rem 2rem}
-.v{display:flex;flex-direction:column;align-items:center;text-align:center;gap:.7rem}
+.vals{display:block}
+.v{display:grid;grid-template-columns:6.5rem 1fr;align-items:center;gap:1.5rem;padding:2rem 0;border-bottom:1px solid rgba(46,21,56,.1)}
 .v img{width:6rem;height:6rem;object-fit:contain}
 .v .n{font-family:'Markazi Text',serif;font-size:2rem;color:var(--gold);line-height:1}
 .v h3{font-size:1.8rem;color:var(--plum)}
 .v p{color:#5d4a66;font-size:.95rem;line-height:1.9;max-width:18rem}
 /* waitlist */
-.wait{background:#EFE3CF;color:var(--plum);text-align:center;position:relative;overflow:hidden}
+.wait{background:var(--cream);color:var(--plum);text-align:center;position:relative;overflow:hidden}
 .wait .ill{position:absolute;left:4%;bottom:0;width:clamp(4rem,12vw,8rem);opacity:.95}
 @media(max-width:600px){.wait .ill{width:3.6rem;left:3%;opacity:.8}}
 .wait h2{font-size:clamp(2.2rem,8vw,3.2rem)}
@@ -82,9 +82,8 @@ footer nav a{border-bottom:1px solid var(--gold);padding-bottom:2px}
 footer small{display:block;margin-top:2rem;opacity:.5;font-size:.75rem}
 .reveal{opacity:0;transform:translateY(16px);transition:opacity 1s,transform 1s}
 .reveal.in{opacity:1;transform:none}
-.v>div{text-align:center}.v p{margin:auto}
-@media(min-width:560px){.vals{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:960px){.vals{grid-template-columns:repeat(4,1fr)}.values .wrap{max-width:72rem}}
+.v>div{text-align:right}.v p{max-width:none}
+@media(max-width:520px){.v{grid-template-columns:4.5rem 1fr;gap:1rem}.v img{width:4.5rem;height:4.5rem}}
 </style>
 </head>
 <body>
@@ -118,7 +117,7 @@ footer small{display:block;margin-top:2rem;opacity:.5;font-size:.75rem}
 <section class="wait" id="join"><div class="wrap reveal">
 <img class="ill" src="crocus.png" alt="">
 <p class="eyebrow">برداشت ۱۴۰۵</p>
-<h2>اولین کسی باش که ریشه به او می‌رسد.</h2>
+<h2>ریشه، اول به دست تو برسد.</h2>
 <!-- FORM_ACTION: Google Form formResponse URL + entry.XXXX name -->
 <form id="f" action="FORM_ACTION" method="POST">
 <input name="entry.FIELD" required placeholder="ایمیل یا شماره" aria-label="ایمیل یا شماره">
