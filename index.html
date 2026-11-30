@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Markazi+Text:wght@400;500;600&family=Vazirmatn:wght@300;400;500&family=Cormorant+Garamond:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
 <style>
-:root{--cream:#F7F1E6;--plum:#2E1538;--plum2:#4A2559;--red:#A8231B;--gold:#C9A24A;--lav:#E6DDF0;--ink:#3A2442}
+:root{--cream:#F8F6F2;--plum:#2E1538;--plum2:#4A2559;--red:#A8231B;--gold:#C9A24A;--lav:#E6DDF0;--ink:#3A2442}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:Vazirmatn,sans-serif;font-weight:300;background:var(--cream);color:var(--ink);font-size:1.05rem;line-height:2}
@@ -38,11 +38,12 @@ section{padding:6rem 0}
 /* values */
 .values{border-top:1px solid rgba(46,21,56,.12)}
 .values h2{text-align:center;font-size:2.4rem;color:var(--plum);margin-bottom:3rem}
-.v{display:grid;grid-template-columns:1fr;justify-items:center;text-align:center;gap:.6rem;padding:2.4rem 0;border-bottom:1px solid rgba(46,21,56,.1)}
-.v img{width:6.5rem;height:6.5rem;object-fit:contain}
+.vals{display:grid;grid-template-columns:1fr;gap:3rem 2rem}
+.v{display:flex;flex-direction:column;align-items:center;text-align:center;gap:.7rem}
+.v img{width:6rem;height:6rem;object-fit:contain}
 .v .n{font-family:'Markazi Text',serif;font-size:2rem;color:var(--gold);line-height:1}
-.v h3{font-size:1.9rem;color:var(--plum)}
-.v p{color:#5d4a66}
+.v h3{font-size:1.8rem;color:var(--plum)}
+.v p{color:#5d4a66;font-size:.95rem;line-height:1.9;max-width:18rem}
 /* waitlist */
 .wait{background:#EFE3CF;color:var(--plum);text-align:center;position:relative;overflow:hidden}
 .wait .ill{position:absolute;left:4%;bottom:0;width:clamp(4rem,12vw,8rem);opacity:.95}
@@ -57,7 +58,7 @@ button:hover{background:#8d1c15}
 .note{font-size:.9rem;opacity:.7}
 #ok{display:none;font-family:'Markazi Text',serif;font-size:1.6rem;color:var(--red);margin:2rem 0}
 /* quotes */
-.quotes{background:#FCFAF7;text-align:center}
+.quotes{background:var(--cream);text-align:center}
 .car{overflow:hidden}
 .track{display:flex;transition:transform .6s ease}
 .slide{min-width:100%;padding:0 .5rem}
@@ -79,9 +80,11 @@ footer .tag{font-family:'Markazi Text',serif;font-size:1.8rem;color:var(--plum)}
 footer nav{display:flex;flex-wrap:wrap;gap:1.4rem;justify-content:center;margin-top:1.4rem;font-size:.9rem;direction:ltr}
 footer nav a{border-bottom:1px solid var(--gold);padding-bottom:2px}
 footer small{display:block;margin-top:2rem;opacity:.5;font-size:.75rem}
-@media(min-width:720px){.v{grid-template-columns:8rem 1fr;justify-items:start;text-align:right;gap:2rem}.v img{justify-self:center}}
 .reveal{opacity:0;transform:translateY(16px);transition:opacity 1s,transform 1s}
 .reveal.in{opacity:1;transform:none}
+.v>div{text-align:center}.v p{margin:auto}
+@media(min-width:560px){.vals{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:960px){.vals{grid-template-columns:repeat(4,1fr)}.values .wrap{max-width:72rem}}
 </style>
 </head>
 <body>
@@ -104,10 +107,12 @@ footer small{display:block;margin-top:2rem;opacity:.5;font-size:.75rem}
 
 <section class="values"><div class="wrap">
 <h2 class="reveal">ارزش‌های ریشه</h2>
+<div class="vals">
 <div class="v reveal"><img src="crown.png" alt="" loading="lazy"><div><h3>کیفیت پریمیوم</h3><p>از مرغوب‌ترین بخش کلاله‌ی زعفران، با گزینشی دقیق بر پایه‌ی طول رشته و قدرت رنگ‌دهی. اصالت و کیفیت هر محصول با آزمون آزمایشگاهی سنجیده می‌شود، و هیچ دو درجه‌ی کیفی‌ای با هم مخلوط نمی‌شوند.</p></div></div>
 <div class="v reveal"><img src="hand.png" alt="" loading="lazy"><div><h3>چیده‌شده با دست</h3><p>گل‌ها در سپیده‌دم با دست چیده می‌شوند و رشته‌ها با دقت و ظرافت، باز هم با دست، پاک می‌شوند. از برداشت تا آماده‌سازی، هر مرحله با رعایت جزئیات و بی‌هیچ میان‌بری انجام می‌شود.</p></div></div>
 <div class="v reveal"><img src="flower.png" alt="" loading="lazy"><div><h3>تک‌خاستگاه</h3><p>چیده‌شده از یک مزرعه در قلب ایران، و فقط از برداشت پاییز ۱۴۰۵.</p></div></div>
 <div class="v reveal"><img src="threads.png" alt="" loading="lazy"><div><h3>میراثی زنده</h3><p>هدیه‌ای که یادآور آیین کهن ایران است، و محصولی که در آشپزی ایرانی نقشی کلیدی دارد.</p></div></div>
+</div>
 </div></section>
 
 <section class="wait" id="join"><div class="wrap reveal">
