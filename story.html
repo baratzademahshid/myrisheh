@@ -10,39 +10,57 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--cream:#F8F6F2;--plum:#2E1538;--red:#A8231B;--ink:#3A2442}
+:root{--cream:#F4F0E8;--plum:#1F0E27;--plum2:#2E1538;--red:#B3261E;--ink:#2a1f2e;--mute:#8a7f86}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Vazirmatn',sans-serif;background:var(--cream);color:var(--ink);font-size:1.05rem;line-height:2.1}
-.topnav{display:flex;justify-content:space-between;align-items:center;padding:1.1rem 1.4rem;max-width:1100px;margin:auto}
-.topnav a{color:var(--plum);text-decoration:none}
-.topnav .b{font-weight:700;font-size:1.15rem}
-.topnav .l{font-size:.95rem;border:1px solid rgba(46,21,56,.35);padding:.35rem 1rem;border-radius:999px;transition:.2s}
-.topnav .l:hover{background:var(--plum);color:#fff}
-.wrap{max-width:1100px;margin:auto;padding:2rem 1.4rem 5rem;display:grid;gap:3rem}
-figure img{width:100%;height:auto;display:block;border-radius:4px}
-.eyebrow{font-size:.8rem;letter-spacing:.25em;color:var(--red)}
-h1{font-size:clamp(2rem,7vw,3rem);font-weight:700;color:var(--plum);line-height:1.3;margin:.4rem 0 1.6rem}
-h1 span{color:var(--red)}
-.txt p{margin-bottom:1.3rem;text-align:justify}
-.poem{margin-top:2.4rem;padding-top:2rem;border-top:1px solid rgba(46,21,56,.12);text-align:center;color:var(--plum);font-weight:500;font-size:1.15rem;line-height:2.3}
-.poem small{display:block;font-weight:300;font-size:.85rem;color:#6d6266;margin-top:.6rem}
-.cta{display:inline-block;margin-top:2.4rem;background:var(--red);color:#fff;text-decoration:none;padding:.7rem 1.6rem;border-radius:12px}
-@media(min-width:860px){.wrap{grid-template-columns:5fr 6fr;align-items:start;padding-top:3rem}figure{position:sticky;top:2rem}}
+body{font-family:'Vazirmatn',sans-serif;background:var(--cream);color:var(--ink);font-size:1.02rem;line-height:2.15}
+a{color:inherit;text-decoration:none}
+.topnav{position:absolute;top:0;inset-inline:0;z-index:3;display:flex;justify-content:space-between;align-items:center;padding:1.2rem 1.6rem;color:var(--cream)}
+.topnav .b{font-weight:700;font-size:1.1rem}
+.topnav .l{font-size:.85rem;opacity:.8;border-bottom:1px solid currentColor}
+.hall{background:var(--plum);color:var(--cream);min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:6rem 1.4rem 4rem;position:relative}
+.hall{background:radial-gradient(ellipse 45% 55% at 50% 42%,#3a2146 0%,var(--plum) 70%)}
+.frame{position:relative;width:min(78vw,430px);padding:clamp(.9rem,3vw,1.6rem);background:#0f0713;box-shadow:0 40px 80px rgba(0,0,0,.55),inset 0 0 0 1px rgba(244,240,232,.08)}
+.frame img{display:block;width:100%;height:auto}
+.label{margin-top:2.6rem;width:min(78vw,430px);display:grid;grid-template-columns:auto 1fr;gap:.2rem 1.2rem;font-size:.78rem;line-height:1.9;color:rgba(244,240,232,.75);border-top:1px solid rgba(244,240,232,.18);padding-top:1rem}
+.label b{grid-column:1/-1;font-size:1.05rem;color:var(--cream);font-weight:500}
+.label span:nth-child(odd){color:rgba(244,240,232,.45)}
+.no{position:absolute;bottom:1.6rem;inset-inline-start:1.6rem;font-size:.72rem;letter-spacing:.3em;color:rgba(244,240,232,.4)}
+.wall{max-width:1180px;margin:auto;padding:clamp(4rem,10vw,8rem) 1.6rem}
+.open{font-size:clamp(2.2rem,8vw,5.2rem);font-weight:300;line-height:1.35;color:var(--plum2);max-width:15ch}
+.open em{font-style:normal;font-weight:700;color:var(--red)}
+.cols{display:grid;gap:2.2rem;margin-top:clamp(3rem,8vw,6rem)}
+.cols p{text-align:justify;max-width:34rem}
+.cols .k{font-size:.75rem;letter-spacing:.3em;color:var(--red);margin-bottom:.6rem;display:block}
+.pull{font-size:clamp(1.3rem,3.4vw,1.8rem);font-weight:500;line-height:1.8;color:var(--plum2);border-inline-start:2px solid var(--red);padding-inline-start:1.4rem;max-width:28rem;text-align:right}
+@media(min-width:900px){.cols{grid-template-columns:1fr 1fr;column-gap:5rem}.cols .pull{grid-column:2;margin-top:-1rem}}
+.poem{background:var(--plum);color:var(--cream);text-align:center;padding:clamp(5rem,14vw,10rem) 1.6rem}
+.poem p{font-size:clamp(1.5rem,5vw,3rem);font-weight:300;line-height:1.9}
+.poem p span{display:block}
+.poem small{display:block;margin-top:2rem;font-size:.75rem;letter-spacing:.35em;color:rgba(244,240,232,.5)}
+.poem a{display:inline-block;margin-top:3.4rem;font-size:.9rem;border:1px solid rgba(244,240,232,.5);padding:.6rem 1.8rem;border-radius:999px;transition:.25s}
+.poem a:hover{background:var(--cream);color:var(--plum)}
 </style>
 </head>
 <body>
-<nav class="topnav"><a class="b" href="/">ریشه</a><a class="l" href="/">← بازگشت</a></nav>
-<main class="wrap">
-<figure><img src="story.jpg" alt="گل‌های زعفران در گلدان برنجی روی نیمکت چوبی" width="1500" height="2000"></figure>
-<article class="txt">
-<p class="eyebrow">داستان ریشه</p>
-<h1>آنچه می‌بینیم، همیشه <span>همه‌چیز</span> نیست</h1>
-<p>گاهی ارزش‌هایی وجود دارند که نیاز به شناخته‌شدن دارند. «ریشه» از نگاهی تازه به زعفران زاییده شده؛ نگاهی که می‌خواهد گران‌بهاترین ادویه‌ی جهان را از یک کالای فروشگاهی به جایگاه یک اثر هنری در جهان طعم و تجربه ارتقا دهد.</p>
-<p>ما در میراث کهن ایران ریشه داریم؛ جایی که تاریخ، فرهنگ و طبیعت در پیوندی دیرینه، این گیاه اعجاب‌آور را امروز به دست جهان رسانده است.</p>
-<p>همانند یک موزه که با فراهم‌کردن بستری شایسته، اثری هنری را از انزوا بیرون می‌آورد و امکان مواجهه‌ای تازه با آن را فراهم می‌کند، ریشه نیز در پی آشکار ساختن وجوه کمتر دیده‌شده‌ی زعفران و فراهم‌کردن بستری برای حضور دوباره‌اش در جهان معاصر است؛ بستری که زعفران را از مرزهای سنتی آشپزی فراتر می‌برد و برای آن جایی در فرهنگ هدیه‌دادن، تجربه‌ی زیبایی و زندگی مدرن باز می‌کند.</p>
-<p class="poem">بیا تا گل برافشانیم و می در ساغر اندازیم<br>فلک را سقف بشکافیم و طرحی نو دراندازیم<small>حافظ</small></p>
-<a class="cta" href="/#join">خبرم کن</a>
-</article>
-</main>
+<nav class="topnav"><a class="b" href="/">ریشه</a><a class="l" href="/">بازگشت به خانه</a></nav>
+<section class="hall">
+<div class="frame"><img src="story.jpg?v=2" alt="گل‌های زعفران در گلدان برنجی روی نیمکت چوبی" width="1400" height="1750"></div>
+<div class="label"><b>ریشه</b><span>جنس</span><span>گل زعفران، برنج، چوب</span><span>خاستگاه</span><span>ایران</span><span>تاریخ</span><span>پاییز ۱۴۰۵</span></div>
+<span class="no">اثر شماره‌ی ۰۱</span>
+</section>
+<section class="wall">
+<h1 class="open">آنچه می‌بینیم، همیشه <em>همه‌چیز</em> نیست.</h1>
+<div class="cols">
+<p><span class="k">نگاه</span>گاهی ارزش‌هایی وجود دارند که نیاز به شناخته‌شدن دارند. «ریشه» از نگاهی تازه به زعفران زاییده شده؛ نگاهی که می‌خواهد گران‌بهاترین ادویه‌ی جهان را از یک کالای فروشگاهی به جایگاه یک اثر هنری در جهان طعم و تجربه ارتقا دهد.</p>
+<p><span class="k">ریشه</span>ما در میراث کهن ایران ریشه داریم؛ جایی که تاریخ، فرهنگ و طبیعت در پیوندی دیرینه، این گیاه اعجاب‌آور را امروز به دست جهان رسانده است.</p>
+<p><span class="k">موزه</span>همانند یک موزه که با فراهم‌کردن بستری شایسته، اثری هنری را از انزوا بیرون می‌آورد و امکان مواجهه‌ای تازه با آن را فراهم می‌کند، ریشه نیز در پی آشکار ساختن وجوه کمتر دیده‌شده‌ی زعفران و فراهم‌کردن بستری برای حضور دوباره‌اش در جهان معاصر است.</p>
+<p class="pull">بستری که زعفران را از مرزهای سنتی آشپزی فراتر می‌برد و برایش جایی در فرهنگ هدیه‌دادن، تجربه‌ی زیبایی و زندگی مدرن باز می‌کند.</p>
+</div>
+</section>
+<section class="poem">
+<p><span>بیا تا گل برافشانیم و می در ساغر اندازیم</span><span>فلک را سقف بشکافیم و طرحی نو دراندازیم</span></p>
+<small>حافظ</small>
+<a href="/#join">اولین نفری باش که خبردار می‌شود</a>
+</section>
 </body>
 </html>
