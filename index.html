@@ -8,26 +8,31 @@
 <meta property="og:title" content="ریشه | زعفران تک‌خاستگاه">
 <meta property="og:description" content="از یک مزرعه در قلب ایران، چیده‌شده در پاییز ۱۴۰۵.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Markazi+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{--cream:#F8F6F2;--plum:#2E1538;--plum2:#4A2559;--red:#A8231B;--gold:#A8231B;--lav:#E6DDF0;--ink:#3A2442}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:'Markazi Text',serif;font-weight:400;background:var(--cream);color:var(--ink);font-size:1.3rem;line-height:1.9}
-h1,h2,h3,.serif{font-family:'Markazi Text',serif;font-weight:500;line-height:1.25}
+body{font-family:'Vazirmatn',sans-serif;font-weight:400;background:var(--cream);color:var(--ink);font-size:1.05rem;line-height:2}
+h1,h2,h3,.serif{font-family:'Vazirmatn',sans-serif;font-weight:500;line-height:1.25}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:40rem;margin:auto;padding:0 1.5rem}
 section{padding:6rem 0}
 
 .eyebrow{font-size:.8rem;letter-spacing:.25em;color:#9b7a2f;font-weight:400}
 /* hero */
+.topnav{position:absolute;top:0;inset-inline:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:1.1rem 1.4rem}
+.topnav .b{color:#fff;text-decoration:none;font-weight:700;font-size:1.15rem}
+.topnav .l{color:#fff;text-decoration:none;font-size:.95rem;border:1px solid rgba(255,255,255,.6);padding:.35rem 1rem;border-radius:999px;transition:.2s}
+.topnav .l:hover{background:#fff;color:var(--plum)}
+
 .hero{min-height:100svh;display:flex;align-items:center;text-align:center;color:var(--cream);position:relative;overflow:hidden;background:var(--plum)}
 .hero::before{content:"";position:absolute;inset:0;background:url(field.jpg) center top/cover no-repeat}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(46,21,56,.15),rgba(46,21,56,.5))}
 .hero .wrap,.hero .cue{position:relative;z-index:1}
 .hero .ill{width:4.2rem;margin:0 auto 1.4rem;display:block;filter:drop-shadow(0 2px 8px rgba(0,0,0,.35))}
 .hero h1{font-size:clamp(4.5rem,22vw,8rem);font-weight:600}
-.hero .t{font-family:'Markazi Text',serif;font-size:clamp(1.7rem,6vw,2.4rem);color:#fff}
+.hero .t{font-family:'Vazirmatn',sans-serif;font-size:clamp(1.7rem,6vw,2.4rem);color:#fff}
 .hero p.s{font-weight:400;font-size:clamp(1.05rem,3.6vw,1.35rem);opacity:.95}
 
 .hero .cue{position:absolute!important;bottom:2rem;left:50%;transform:translateX(-50%);font-size:.75rem;letter-spacing:.2em;opacity:.6}
@@ -41,7 +46,7 @@ section{padding:6rem 0}
 .vals{display:block}
 .v{display:grid;grid-template-columns:6.5rem 1fr;align-items:center;gap:1.5rem;padding:2rem 0;border-bottom:1px solid rgba(46,21,56,.1)}
 .v img{width:6rem;height:6rem;object-fit:contain}
-.v .n{font-family:'Markazi Text',serif;font-size:2rem;color:var(--gold);line-height:1}
+.v .n{font-family:'Vazirmatn',sans-serif;font-size:2rem;color:var(--gold);line-height:1}
 .v h3{font-size:1.8rem;color:var(--plum)}
 .v p{color:#5d4a66;font-size:.95rem;line-height:1.9;max-width:18rem}
 /* waitlist */
@@ -53,21 +58,21 @@ form{display:flex;gap:.5rem;max-width:22rem;margin:2rem auto 1rem;flex-wrap:wrap
 input{flex:1 1 12rem;font:inherit;font-weight:400;padding:.7rem 1rem;border:1px solid rgba(46,21,56,.25);background:#fff;color:var(--plum);text-align:center;border-radius:12px}
 input::placeholder{color:rgba(46,21,56,.45)}
 input:focus{outline:none;border-color:var(--gold)}
-button{font-family:'Markazi Text',serif;font-size:.95rem;font-weight:500;padding:.7rem 1.6rem;border:0;background:var(--red);color:var(--cream);cursor:pointer;border-radius:12px;transition:background .3s}
+button{font-family:'Vazirmatn',sans-serif;font-size:.95rem;font-weight:500;padding:.7rem 1.6rem;border:0;background:var(--red);color:var(--cream);cursor:pointer;border-radius:12px;transition:background .3s}
 button:hover{background:#8d1c15}
 .note{font-size:.9rem;opacity:.7}
-#ok{display:none;font-family:'Markazi Text',serif;font-size:1.6rem;color:var(--red);margin:2rem 0}
+#ok{display:none;font-family:'Vazirmatn',sans-serif;font-size:1.6rem;color:var(--red);margin:2rem 0}
 /* quotes */
 .quotes{background:#fff;text-align:center}
 .car{overflow:hidden}
 .track{display:flex;transition:transform .6s ease}
 .slide{min-width:100%;padding:0 .5rem}
-.who{font-family:'Markazi Text',serif;font-size:1rem;letter-spacing:.08em;color:#3b3236}
-.src{font-family:'Markazi Text',serif;font-size:.8rem;color:#6d6266;margin-bottom:1.4rem}
-.slide q{quotes:none;display:block;font-family:'Markazi Text',serif;font-size:clamp(2rem,7vw,3rem);line-height:1.35;color:#2a2326}
+.who{font-family:'Vazirmatn',sans-serif;font-size:1rem;letter-spacing:.08em;color:#3b3236}
+.src{font-family:'Vazirmatn',sans-serif;font-size:.8rem;color:#6d6266;margin-bottom:1.4rem}
+.slide q{quotes:none;display:block;font-family:'Vazirmatn',sans-serif;font-size:clamp(2rem,7vw,3rem);line-height:1.35;color:#2a2326}
 .slide.en{direction:ltr}
-.slide.en .who,.slide.en .src{text-transform:uppercase;font-family:'Markazi Text',serif;font-style:normal}
-.slide.en q{font-family:'Markazi Text',serif;font-style:normal;font-weight:500}
+.slide.en .who,.slide.en .src{text-transform:uppercase;font-family:'Vazirmatn',sans-serif;font-style:normal}
+.slide.en q{font-family:'Vazirmatn',sans-serif;font-style:normal;font-weight:500}
 .ctrl{display:flex;align-items:center;justify-content:center;gap:1.2rem;margin-top:2.2rem;direction:ltr}
 .ctrl button{background:none;color:#3b3236;font-size:1.3rem;padding:.2rem .5rem}
 .ctrl button:hover{background:none;opacity:.6}
@@ -76,7 +81,7 @@ button:hover{background:#8d1c15}
 .dots i.on{width:2.6rem;background:#2a2326}
 /* footer */
 footer{text-align:center;padding:4rem 1.5rem 3rem}
-footer .tag{font-family:'Markazi Text',serif;font-size:1.8rem;color:var(--plum)}
+footer .tag{font-family:'Vazirmatn',sans-serif;font-size:1.8rem;color:var(--plum)}
 footer nav{display:flex;flex-wrap:wrap;gap:1.4rem;justify-content:center;margin-top:1.4rem;font-size:.9rem;direction:ltr}
 footer nav a{display:inline-flex;width:2.6rem;height:2.6rem;align-items:center;justify-content:center;border:1px solid rgba(46,21,56,.25);border-radius:50%;color:var(--plum);transition:all .3s}footer nav a:hover{background:var(--red);border-color:var(--red);color:#fff}
 footer small{display:block;margin-top:2rem;opacity:.5;font-size:.75rem}
@@ -88,6 +93,7 @@ footer small{display:block;margin-top:2rem;opacity:.5;font-size:.75rem}
 </head>
 <body>
 <section class="hero">
+<nav class="topnav"><a class="b" href="/">ریشه</a><a class="l" href="story.html">داستان ریشه</a></nav>
 <div class="wrap">
 <h1>ریشه</h1>
 <p class="t">زعفران تک‌خاستگاه</p>
