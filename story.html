@@ -75,7 +75,7 @@ a{color:inherit;text-decoration:none}
 }
 .topnav .back:hover{background:#1f2a1b;color:#fff;border-color:#1f2a1b}
 
-.origin{padding:3.5rem 0 5rem}
+.origin{padding:3.5rem 0 2.8rem}
 .container{max-width:1280px;margin:0 auto;padding:0 1.5rem}
 .origin-intro{max-width:780px;margin-bottom:2.6rem}
 .kicker{
@@ -308,6 +308,120 @@ a{color:inherit;text-decoration:none}
   .region-copy h2{font-size:1.5rem}
   .region-copy p.body{font-size:.9rem}
 }
+
+/* birth section */
+.birth-section{padding:0 0 5rem}
+.birth-card{
+  background:var(--surface);
+  border-radius:var(--radius-xl);
+  box-shadow:var(--shadow-soft);
+  padding:52px;
+  display:grid;
+  grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);
+  gap:48px;
+  align-items:center;
+}
+.birth-copy{display:flex;flex-direction:column}
+.birth-subkicker{font-size:.78rem;color:var(--muted);margin:-.45rem 0 1.4rem}
+.birth-copy h2{
+  font-family:'AbarMidFaNum-Bold',sans-serif;
+  font-weight:400;
+  font-size:clamp(2.1rem,4vw,3.2rem);
+  line-height:1.18;
+  color:var(--ink);
+  margin:0 0 1.6rem;
+}
+.birth-copy p.body{
+  font-size:.96rem;
+  line-height:1.95;
+  color:var(--muted);
+  text-align:justify;
+  margin-bottom:1.15rem;
+}
+.birth-emphasis{
+  font-family:'AbarMidFaNum-Bold',sans-serif;
+  font-size:1.05rem;
+  color:var(--ink);
+  margin:.3rem 0 1.6rem;
+}
+.birth-traits{
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  padding:14px 0;
+  font-size:.8rem;
+  color:#7a5b2c;
+  font-family:'AbarMidFaNum-Bold',sans-serif;
+  margin-bottom:1.5rem;
+}
+.birth-link{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  font-family:'AbarMidFaNum-Bold',sans-serif;
+  font-size:.92rem;
+  color:var(--ink);
+  align-self:flex-start;
+  transition:opacity .2s;
+}
+.birth-link:hover{opacity:.65}
+
+.birth-gallery{
+  display:grid;
+  grid-template-columns:1fr 112px;
+  gap:14px;
+  align-items:stretch;
+  direction:ltr;
+}
+.birth-main{
+  border-radius:28px;
+  overflow:hidden;
+  height:540px;
+  background:#e9e9e5;
+}
+.birth-main img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+  transition:opacity .22s ease;
+}
+.birth-main img.fade{opacity:.25}
+.birth-strip{
+  display:grid;
+  grid-template-rows:repeat(3,1fr);
+  gap:12px;
+  height:540px;
+}
+.birth-thumb{
+  appearance:none;
+  border:0;
+  padding:0;
+  border-radius:20px;
+  overflow:hidden;
+  cursor:pointer;
+  background:#e9e9e5;
+  opacity:.92;
+  transition:opacity .2s,box-shadow .2s,transform .2s;
+}
+.birth-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.birth-thumb:hover{opacity:.95}
+.birth-thumb.active{opacity:1;box-shadow:0 0 0 2.5px #1f2a1b}
+
+@media(max-width:1020px){
+  .birth-card{grid-template-columns:1fr;padding:36px 28px;gap:32px}
+  .birth-main{height:460px}
+  .birth-strip{height:460px}
+}
+@media(max-width:600px){
+  .birth-section{padding:0 0 3.5rem}
+  .birth-card{border-radius:30px;padding:26px 18px;gap:24px}
+  .birth-gallery{grid-template-columns:1fr;gap:10px}
+  .birth-main{height:360px;border-radius:22px}
+  .birth-strip{grid-template-rows:none;grid-template-columns:repeat(3,1fr);height:100px;gap:10px}
+  .birth-thumb{border-radius:16px}
+  .birth-copy h2{font-size:1.85rem}
+  .birth-copy p.body{font-size:.9rem}
+}
 </style>
 </head>
 <body>
@@ -353,6 +467,41 @@ a{color:inherit;text-decoration:none}
       <button type="button" data-pin="karkas">کوهستان کرکس</button>
       <button type="button" data-pin="natanz">نطنز</button>
       <button type="button" data-pin="iran">ایران</button>
+    </div>
+
+  </div>
+</section>
+
+<section class="birth-section" id="birth-section">
+  <div class="container">
+    <div class="birth-card">
+      <div class="birth-copy">
+        <p class="kicker">بنیان‌گذار · ریشه</p>
+        <p class="birth-subkicker">داستان تولد</p>
+        <h2>ریشه چگونه متولد شد؟</h2>
+        <p class="body">انتخاب نام ریشه تصادفی نبود. بنیان‌گذار ریشه به عنوان تراپیست تحلیلی، در حرفه خود همیشه با ریشه‌ها سروکار داشته‌؛ با آنچه در لایه‌های کمتردیده‌شدهٔ تجربهٔ انسان حضور دارد، بر اکنون اثر می‌گذارد و اگر شناخته شود، امکان ساختن مسیری تازه را فراهم می‌کند. اما این بازگشت به معنای ماندن در گذشته نیست؛ شناختن آن است برای ساختن رابطه‌ای تازه با امروز.</p>
+        <p class="body">پیوند با زعفران طرق‌رود برای او از سال‌ها پیش و از دل آشنایی مستقیم با این زمین‌ها شکل گرفت؛ شناخت نزدیک از فصل‌ها، برداشت و حساسیت‌های کیفیت محصول. کنار هم قرار گرفتن این شناخت با تجربه کار بنیان‌گذار در اکوسیستم استارتاپی و جهان کسب‌وکار، یک پرسش روشن ساخت: چگونه می‌توان این میراث را از چارچوب سنتی و آشنا بیرون آورد و به برندی با هویت مستقل، استاندارد دقیق و زبان معاصر تبدیل کرد؟</p>
+        <p class="birth-emphasis">این‌گونه «ریشه» شکل گرفت.</p>
+        <div class="birth-traits">اصالت · شناخت · استاندارد · زبان معاصر</div>
+        <a class="birth-link" href="/#join">عضویت در لیست انتظار برداشت ۱۴۰۵ <span>←</span></a>
+      </div>
+
+      <div class="birth-gallery" data-birth-gallery>
+        <div class="birth-main">
+          <img id="birth-main-img" src="birth-1.jpg" alt="گل‌های زعفران در قاب طلایی در مزرعه طرق‌رود" width="1050" height="1400">
+        </div>
+        <div class="birth-strip">
+          <button type="button" class="birth-thumb" data-src="birth-top.jpg" data-alt="مزرعه زعفران ریشه در طرق‌رود" aria-label="عکس اول">
+            <img src="birth-top.jpg" alt="مزرعه زعفران ریشه">
+          </button>
+          <button type="button" class="birth-thumb" data-src="birth-2.jpg" data-alt="بنیان‌گذار ریشه با قاب طلایی در مزرعه زعفران طرق‌رود" aria-label="عکس دوم">
+            <img src="birth-2.jpg" alt="بنیان‌گذار ریشه در مزرعه زعفران">
+          </button>
+          <button type="button" class="birth-thumb" data-src="birth-3.jpg" data-alt="مزرعه زعفران طرق‌رود در دامنه کوهستان" aria-label="عکس سوم">
+            <img src="birth-3.jpg" alt="مزرعه زعفران طرق‌رود">
+          </button>
+        </div>
+      </div>
     </div>
 
     <div class="bottom-cta">
@@ -473,6 +622,32 @@ a{color:inherit;text-decoration:none}
   tabs.forEach(function(btn){
     btn.addEventListener('click', function(){
       focusPin(btn.getAttribute('data-pin'), true);
+    });
+  });
+})();
+</script>
+<script>
+(function(){
+  var mainImg = document.getElementById('birth-main-img');
+  var thumbs = document.querySelectorAll('.birth-thumb');
+  if(!mainImg || !thumbs.length) return;
+  thumbs.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var src = btn.getAttribute('data-src');
+      var alt = btn.getAttribute('data-alt') || '';
+      if(mainImg.getAttribute('src') === src){
+        src = 'birth-1.jpg';
+        alt = 'گل‌های زعفران در قاب طلایی در مزرعه طرق‌رود';
+        thumbs.forEach(function(t){ t.classList.remove('active'); });
+      } else {
+        thumbs.forEach(function(t){ t.classList.toggle('active', t === btn); });
+      }
+      mainImg.classList.add('fade');
+      setTimeout(function(){
+        mainImg.src = src;
+        mainImg.alt = alt;
+        mainImg.classList.remove('fade');
+      }, 150);
     });
   });
 })();
