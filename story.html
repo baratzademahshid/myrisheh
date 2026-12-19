@@ -412,6 +412,111 @@ a{color:inherit;text-decoration:none}
   .birth-copy h2{font-size:1.85rem}
   .birth-copy p.body{font-size:.9rem}
 }
+
+/* vision / heritage band */
+.vision-section{
+  background:#A8231B;
+  color:#fff;
+  padding:5.5rem 0;
+}
+.vision-grid{
+  display:grid;
+  grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);
+  gap:56px;
+  align-items:center;
+}
+.vision-copy{display:flex;flex-direction:column}
+.vision-kicker{
+  font-family:'AbarMidFaNum-Bold',sans-serif;
+  font-size:.82rem;
+  color:#f3d59b;
+  margin-bottom:1.1rem;
+}
+.vision-copy h2{
+  font-family:'AbarMidFaNum-Bold',sans-serif;
+  font-weight:400;
+  font-size:clamp(2.2rem,4.4vw,3.4rem);
+  line-height:1.18;
+  color:#fff;
+  margin:0 0 1.8rem;
+}
+.vision-copy p.body{
+  font-size:.97rem;
+  line-height:2;
+  color:rgba(255,255,255,.84);
+  text-align:justify;
+  margin-bottom:1.3rem;
+}
+.vision-copy p.highlight{
+  font-family:'AbarMidFaNum-Bold',sans-serif;
+  font-size:1.12rem;
+  line-height:1.85;
+  color:#fff;
+  margin:.2rem 0 1.4rem;
+}
+.vision-sign{
+  margin-top:1.4rem;
+  padding-top:1.4rem;
+  border-top:1px solid rgba(255,255,255,.22);
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+}
+.vision-sign strong{
+  font-family:'AbarMidFaNum-Bold',sans-serif;
+  font-weight:400;
+  font-size:1rem;
+  color:#fff;
+}
+.vision-sign span{
+  font-size:.78rem;
+  color:rgba(255,255,255,.68);
+}
+.vision-photo{
+  position:relative;
+  border-radius:28px;
+  overflow:hidden;
+  aspect-ratio:4/5;
+  max-height:620px;
+  width:100%;
+  background:#7e1913;
+}
+.vision-photo img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center center;
+  display:block;
+}
+.vision-badge{
+  position:absolute;
+  left:18px;
+  bottom:18px;
+  padding:8px 16px;
+  border-radius:999px;
+  background:rgba(42,10,8,.62);
+  backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);
+  color:rgba(255,255,255,.92);
+  font-size:.76rem;
+  font-family:'AbarMidFaNum-Bold',sans-serif;
+}
+.closing-band{padding:0 0 4.5rem}
+.closing-band .bottom-cta{margin-top:3rem}
+
+@media(max-width:1020px){
+  .vision-section{padding:4rem 0}
+  .vision-grid{grid-template-columns:1fr;gap:36px}
+  .vision-photo{max-height:520px}
+}
+@media(max-width:600px){
+  .vision-section{padding:3.2rem 0}
+  .vision-copy h2{font-size:1.95rem}
+  .vision-copy p.body{font-size:.91rem}
+  .vision-copy p.highlight{font-size:1.02rem}
+  .vision-photo{border-radius:22px;max-height:440px}
+  .closing-band{padding:0 0 3.2rem}
+}
 </style>
 </head>
 <body>
@@ -495,6 +600,34 @@ a{color:inherit;text-decoration:none}
       </div>
     </div>
 
+  </div>
+</section>
+
+<section class="vision-section" id="vision-section">
+  <div class="container">
+    <div class="vision-grid">
+      <div class="vision-copy">
+        <p class="vision-kicker">میراث و نگاه تازه</p>
+        <h2>نگاهی تازه به زعفران</h2>
+        <p class="body">زعفران، گران‌ترین ادویه جهان، قرن‌هاست بخشی از میراث کشاورزی و فرهنگی ایران است و ایران ۹۰ درصد زعفران جهان را تامین میکند؛ گاهی ارزش‌هایی در اثر عادت و تکرار در حاشیه می‌مانند و بخشی از ظرفیت و معنای خود را از دست می‌دهند. حضور زعفران نیز در ایران امروز اغلب به مرزهای آشنای آشپزی روزمره محدود مانده است.</p>
+        <p class="highlight">ریشه می‌خواهد وجوه کمتر دیده‌شدهٔ زعفران را آشکار کند و امکان مواجهه‌ای تازه با آن را فراهم سازد.</p>
+        <p class="body">این مسیر برای ما از سخت‌گیری در شناخت خاستگاه، کیفیت، برداشت دست‌چین و جزئیات محصول آغاز می‌شود، اما در آن متوقف نمی‌ماند. ما می‌خواهیم زعفران را نه صرفاً به‌عنوان یک کالای فروشگاهی، بلکه به‌عنوان محصولی با هویت، اصالت و تجربهٔ حسی و فرهنگی معرفی کنیم؛ محصولی که در زندگی معاصر، تجربهٔ زیبایی و فرهنگ هدیه‌دادن نیز جایگاه خودش را داشته باشد.</p>
+        <div class="vision-sign">
+          <strong>ریشه</strong>
+          <span>طرق‌رود · ایران</span>
+        </div>
+      </div>
+
+      <div class="vision-photo">
+        <img src="vision.jpg" alt="گل‌های تازه زعفران در پارچ نقره‌ای روی چهارپایه چوبی" width="1050" height="1400">
+        <span class="vision-badge">طرق‌رود · پاییز ۱۴۰۵</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="closing-band">
+  <div class="container">
     <div class="bottom-cta">
       <p>برداشت پاییز ۱۴۰۵، مستقیم از مزرعه طرق‌رود.</p>
       <a href="/#join">اولین نفری باش که خبردار می‌شود ←</a>
