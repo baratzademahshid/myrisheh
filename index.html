@@ -29,12 +29,20 @@ section{padding:6rem 0}
 
 .eyebrow{font-size:.8rem;color:#9b7a2f;font-weight:400}
 /* hero */
-.topnav{position:absolute;top:0;inset-inline:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:1.1rem 1.4rem}
-.topnav .b{font-family:'AbarMidFaNum-Bold',sans-serif;color:#fff;text-decoration:none;font-weight:400;font-size:1.15rem}
-.topnav .l{color:#fff;text-decoration:none;font-size:.95rem;border:1px solid rgba(255,255,255,.6);padding:.35rem 1rem;border-radius:999px;transition:.2s}
-.topnav .l:hover{background:#fff;color:var(--plum)}
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(24,24,20,.07)}
+.hdr-in{max-width:1280px;margin:0 auto;padding:.8rem 1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.hdr-brand{display:flex;flex-direction:column;line-height:1.15;color:#171712;text-decoration:none}
+.hdr-brand strong{font-family:'AbarMidFaNum-Bold',sans-serif;font-weight:400;font-size:1.35rem}
+.hdr-brand small{font-size:.7rem;color:#7a7a72;margin-top:2px}
+.hdr-nav{display:flex;align-items:center;gap:.35rem}
+.hdr-nav a{padding:.48rem 1rem;border-radius:999px;font-family:'AbarMidFaNum-Bold',sans-serif;font-size:.88rem;color:#4a4a44;text-decoration:none;transition:background .2s,color .2s}
+.hdr-nav a:hover{color:#171712;background:rgba(24,24,20,.05)}
+.hdr-nav a.on{background:#ededeb;color:#171712}
+.hdr-cta{display:inline-flex;align-items:center;gap:.55rem;background:#2E1538;color:#fff;padding:.62rem 1.25rem;border-radius:999px;font-family:'AbarMidFaNum-Bold',sans-serif;font-size:.84rem;text-decoration:none;white-space:nowrap;transition:opacity .2s}
+.hdr-cta:hover{opacity:.88}
+@media(max-width:860px){.hdr-in{padding:.7rem 1rem;flex-wrap:wrap}.hdr-nav{order:3;width:100%;justify-content:center;padding-top:.45rem;border-top:1px solid rgba(24,24,20,.06);gap:.2rem}.hdr-nav a{padding:.38rem .75rem;font-size:.82rem}.hdr-cta{padding:.5rem 1rem;font-size:.78rem}}
 
-.hero{min-height:100svh;display:flex;align-items:center;text-align:center;color:var(--cream);position:relative;overflow:hidden;background:var(--plum)}
+.hero{min-height:calc(100svh - 68px);display:flex;align-items:center;text-align:center;color:var(--cream);position:relative;overflow:hidden;background:var(--plum)}
 .hero::before{content:"";position:absolute;inset:0;background:url(field.jpg) center top/cover no-repeat}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(46,21,56,.15),rgba(46,21,56,.5))}
 .hero .wrap,.hero .cue{position:relative;z-index:1}
@@ -116,8 +124,19 @@ footer small{display:block;margin-top:2rem;opacity:.5;font-size:.75rem}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"ریشه","alternateName":"RISHEH","url":"https://myrisheh.com/","logo":"https://myrisheh.com/favicon.png","description":"زعفران تک‌خاستگاه از یک مزرعه در قلب ایران","sameAs":["https://instagram.com/myrisheh","https://x.com/myrisheh"]}</script>
 </head>
 <body>
+<header class="site-header">
+  <div class="hdr-in">
+    <a class="hdr-brand" href="/"><strong>ریشه</strong><small>زعفران تک‌خاستگاه</small></a>
+    <nav class="hdr-nav" aria-label="منوی اصلی">
+      <a href="/" class="on">خانه</a>
+      <a href="story.html">داستان ریشه</a>
+      <a href="story.html#origin-map-section">مزرعه</a>
+      <a href="/#values">ارزش‌ها</a>
+    </nav>
+    <a class="hdr-cta" href="/#join">عضویت در لیست انتظار <span>←</span></a>
+  </div>
+</header>
 <section class="hero">
-<nav class="topnav"><a class="b" href="/">ریشه</a><a class="l" href="story.html">داستان ریشه</a></nav>
 <div class="wrap">
 <h1>ریشه</h1>
 <p class="t">زعفران تک‌خاستگاه</p>
@@ -132,7 +151,7 @@ footer small{display:block;margin-top:2rem;opacity:.5;font-size:.75rem}
 <p>سرزمینی که از دیرباز زعفران را به همه نقاط جهان شناسانده و زعفران بخشی از میراث فرهنگی زنده آن است. در ریشه با وفاداری به همین اصالت می‌خواهیم این ادویه شگفت‌انگیز را به شکلی که در خور آن است بیان کنیم.</p>
 </div></section>
 
-<section class="values"><div class="wrap">
+<section class="values" id="values"><div class="wrap">
 <h2 class="reveal">ارزش‌های ریشه</h2>
 <div class="vals">
 <div class="v reveal"><img src="crown.png?v=3" alt="" loading="lazy"><div><h3>کیفیت پریمیوم</h3><p>از مرغوب‌ترین بخش کلاله‌ی زعفران، با گزینشی دقیق بر پایه‌ی طول رشته و قدرت رنگ‌دهی. اصالت و کیفیت هر محصول با آزمون آزمایشگاهی سنجیده می‌شود، و هیچ دو درجه‌ی کیفی‌ای با هم مخلوط نمی‌شوند.</p></div></div>

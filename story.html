@@ -51,29 +51,18 @@ body{
   -webkit-font-smoothing:antialiased;
 }
 a{color:inherit;text-decoration:none}
-.topnav{
-  max-width:1280px;
-  margin:0 auto;
-  padding:1.4rem 1.5rem 0;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-}
-.topnav .brand{
-  font-family:'AbarMidFaNum-Bold',sans-serif;
-  font-size:1.3rem;
-  color:var(--ink);
-}
-.topnav .back{
-  font-size:.9rem;
-  color:var(--muted);
-  background:rgba(255,255,255,.85);
-  border:1px solid var(--line);
-  padding:.45rem 1.1rem;
-  border-radius:999px;
-  transition:.2s;
-}
-.topnav .back:hover{background:#1f2a1b;color:#fff;border-color:#1f2a1b}
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(24,24,20,.07)}
+.hdr-in{max-width:1280px;margin:0 auto;padding:.8rem 1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.hdr-brand{display:flex;flex-direction:column;line-height:1.15;color:#171712;text-decoration:none}
+.hdr-brand strong{font-family:'AbarMidFaNum-Bold',sans-serif;font-weight:400;font-size:1.35rem}
+.hdr-brand small{font-size:.7rem;color:#7a7a72;margin-top:2px}
+.hdr-nav{display:flex;align-items:center;gap:.35rem}
+.hdr-nav a{padding:.48rem 1rem;border-radius:999px;font-family:'AbarMidFaNum-Bold',sans-serif;font-size:.88rem;color:#4a4a44;text-decoration:none;transition:background .2s,color .2s}
+.hdr-nav a:hover{color:#171712;background:rgba(24,24,20,.05)}
+.hdr-nav a.on{background:#ededeb;color:#171712}
+.hdr-cta{display:inline-flex;align-items:center;gap:.55rem;background:#2E1538;color:#fff;padding:.62rem 1.25rem;border-radius:999px;font-family:'AbarMidFaNum-Bold',sans-serif;font-size:.84rem;text-decoration:none;white-space:nowrap;transition:opacity .2s}
+.hdr-cta:hover{opacity:.88}
+@media(max-width:860px){.hdr-in{padding:.7rem 1rem;flex-wrap:wrap}.hdr-nav{order:3;width:100%;justify-content:center;padding-top:.45rem;border-top:1px solid rgba(24,24,20,.06);gap:.2rem}.hdr-nav a{padding:.38rem .75rem;font-size:.82rem}.hdr-cta{padding:.5rem 1rem;font-size:.78rem}}
 
 .origin{padding:3.5rem 0 2.8rem}
 .container{max-width:1280px;margin:0 auto;padding:0 1.5rem}
@@ -597,10 +586,18 @@ a{color:inherit;text-decoration:none}
 </style>
 </head>
 <body>
-<nav class="topnav">
-  <a class="brand" href="/">ریشه</a>
-  <a class="back" href="/">بازگشت به خانه</a>
-</nav>
+<header class="site-header">
+  <div class="hdr-in">
+    <a class="hdr-brand" href="/"><strong>ریشه</strong><small>زعفران تک‌خاستگاه</small></a>
+    <nav class="hdr-nav" aria-label="منوی اصلی">
+      <a href="/">خانه</a>
+      <a href="story.html" class="on">داستان ریشه</a>
+      <a href="story.html#origin-map-section">مزرعه</a>
+      <a href="/#values">ارزش‌ها</a>
+    </nav>
+    <a class="hdr-cta" href="/#join">عضویت در لیست انتظار <span>←</span></a>
+  </div>
+</header>
 
 <section class="origin" id="origin-map-section">
   <div class="container">
@@ -716,7 +713,7 @@ a{color:inherit;text-decoration:none}
 
       <div class="vision-photo">
         <img src="vision.jpg" alt="گل‌های تازه زعفران در پارچ نقره‌ای روی چهارپایه چوبی" width="1050" height="1400">
-        <span class="vision-badge">طرق‌رود · پاییز ۱۴۰۵</span>
+        <span class="vision-badge">تهران پاییز ۱۴۰۵</span>
       </div>
     </div>
   </div>
