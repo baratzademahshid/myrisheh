@@ -208,18 +208,95 @@ a{color:inherit;text-decoration:none}
   min-width:0;
 }
 .region-photo{
+  position:relative;
   margin:16px 16px 0;
   border-radius:var(--radius-md);
   overflow:hidden;
   height:320px;
   flex:0 0 auto;
+  background:#e9e9e5;
 }
-.region-photo img{
+.region-slides{
+  display:flex;
+  height:100%;
+  overflow-x:auto;
+  scroll-snap-type:x mandatory;
+  scroll-behavior:smooth;
+  scrollbar-width:none;
+  -webkit-overflow-scrolling:touch;
+}
+.region-slides::-webkit-scrollbar{display:none}
+.region-slide{
+  position:relative;
+  flex:0 0 100%;
+  width:100%;
+  height:100%;
+  scroll-snap-align:start;
+}
+.region-slide img{
   width:100%;
   height:100%;
   object-fit:cover;
-  object-position:center 35%;
   display:block;
+}
+.region-cap{
+  position:absolute;
+  right:14px;
+  bottom:14px;
+  padding:6px 13px;
+  border-radius:999px;
+  background:rgba(24,24,22,.64);
+  backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);
+  color:#fff;
+  font-size:.74rem;
+  font-family:'AbarMidFaNum-Bold',sans-serif;
+  pointer-events:none;
+}
+.region-nav{
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  width:32px;
+  height:32px;
+  border-radius:50%;
+  border:0;
+  background:rgba(255,255,255,.84);
+  backdrop-filter:blur(8px);
+  color:#1f2a1b;
+  font-size:17px;
+  line-height:1;
+  cursor:pointer;
+  display:grid;
+  place-items:center;
+  box-shadow:0 4px 12px rgba(0,0,0,.14);
+  z-index:2;
+  transition:opacity .2s,background .2s;
+}
+.region-nav:hover{background:#fff}
+.region-nav.prev{right:12px}
+.region-nav.next{left:12px}
+.region-dots{
+  position:absolute;
+  left:14px;
+  bottom:18px;
+  display:flex;
+  gap:5px;
+  z-index:2;
+}
+.region-dots button{
+  width:6px;
+  height:6px;
+  border-radius:999px;
+  border:0;
+  padding:0;
+  background:rgba(255,255,255,.55);
+  cursor:pointer;
+  transition:width .2s,background .2s;
+}
+.region-dots button.active{
+  width:18px;
+  background:#fff;
 }
 .region-copy{
   padding:28px 32px 32px;
@@ -530,13 +607,32 @@ a{color:inherit;text-decoration:none}
     <div class="origin-intro">
       <p class="kicker">خاستگاه ریشه</p>
       <h1>مزرعه کجاست؟</h1>
-      <p class="lead">پیش از برداشت، بسته‌بندی و عطر زعفران، یک دره کوهستانی در پای کرکس هست؛ جایی که اقلیم، خاک و قنات بستر ریشه را می‌سازند.</p>
     </div>
 
     <div class="origin-grid">
       <article class="region-story">
         <div class="region-photo">
-          <img src="tarqrud.jpg" alt="مزرعه زعفران ریشه در دره طرق‌رود با پس‌زمینه کوهستان کرکس" width="1050" height="1400">
+          <div class="region-slides" id="region-slides" aria-label="گالری تصاویر طرق‌رود">
+            <div class="region-slide">
+              <img src="tarqrud.jpg" alt="مزرعه زعفران طرق‌رود پاییز ۱۴۰۵" style="object-position:center 35%" width="1050" height="1400">
+              <span class="region-cap">مزرعه زعفران طرق‌رود پاییز ۱۴۰۵</span>
+            </div>
+            <div class="region-slide">
+              <img src="tarqrud-castle.jpg" alt="قلعه طرق‌رود مربوط دوره ساسانی" style="object-position:center 72%" width="1050" height="1400">
+              <span class="region-cap">قلعه طرق‌رود مربوط دوره ساسانی</span>
+            </div>
+            <div class="region-slide">
+              <img src="tarqrud-cypress.jpg" alt="صبرین سرو ۱۴۰۰ساله طرق‌رود" style="object-position:center 50%" width="1400" height="1050">
+              <span class="region-cap">صبرین سرو ۱۴۰۰ساله طرق‌رود</span>
+            </div>
+          </div>
+          <button type="button" class="region-nav prev" id="region-prev" aria-label="عکس قبلی">›</button>
+          <button type="button" class="region-nav next" id="region-next" aria-label="عکس بعدی">‹</button>
+          <div class="region-dots" id="region-dots" aria-label="انتخاب عکس">
+            <button type="button" class="active" data-slide="0" aria-label="عکس ۱"></button>
+            <button type="button" data-slide="1" aria-label="عکس ۲"></button>
+            <button type="button" data-slide="2" aria-label="عکس ۳"></button>
+          </div>
         </div>
         <div class="region-copy">
           <p class="kicker">طرق‌رود · دامنه کرکس</p>
@@ -575,7 +671,7 @@ a{color:inherit;text-decoration:none}
         <p class="birth-subkicker">داستان تولد</p>
         <h2>ریشه چگونه متولد شد؟</h2>
         <p class="body">انتخاب نام ریشه تصادفی نبود بنیان‌گذار ریشه به عنوان تراپیست تحلیلی، در حرفه خود همیشه با ریشه‌ها سروکار داشته‌؛ با آنچه در لایه‌های کمتردیده‌شدهٔ تجربهٔ انسان حضور دارد، بر اکنون اثر می‌گذارد و اگر شناخته شود، امکان ساختن مسیری تازه را فراهم می‌کند.</p>
-        <p class="body">پیوند با زعفران طرق‌رود برای او از سال‌ها پیش و از دل آشنایی مستقیم با این زمین‌های خانوادگی در منطقه طرق‌رود شکل گرفت؛ شناخت نزدیک از فصل‌ها، برداشت و حساسیت‌های کیفیت محصول.</p>
+        <p class="body">پیوند با زعفران طرق‌رود برای او از سال‌ها پیش و از دل آشنایی مستقیم با این زمین‌های خانوادگی شکل گرفت؛ شناخت نزدیک از فصل‌ها، برداشت و حساسیت‌های کیفیت محصول.</p>
         <p class="body">کنار هم قرار گرفتن این شناخت با تجربه کار بنیان‌گذار در اکوسیستم استارتاپی و جهان کسب‌وکار، یک پرسش روشن ساخت: چگونه می‌توان این میراث را از چارچوب سنتی و آشنا بیرون آورد و به برندی با هویت مستقل، استانداردِ دقیق و زبان معاصر تبدیل کرد؟</p>
         <p class="birth-emphasis">این‌گونه «ریشه» شکل گرفت.</p>
         <div class="birth-traits">اصالت · شناخت · استاندارد · زبان معاصر</div>
@@ -748,6 +844,35 @@ a{color:inherit;text-decoration:none}
       focusPin(btn.getAttribute('data-pin'), true);
     });
   });
+})();
+</script>
+<script>
+(function(){
+  var track = document.getElementById('region-slides');
+  var dots = document.querySelectorAll('#region-dots button');
+  var prev = document.getElementById('region-prev');
+  var next = document.getElementById('region-next');
+  if(!track || !dots.length) return;
+  var cur = 0, total = dots.length;
+  function go(idx){
+    cur = (idx + total) % total;
+    var slide = track.children[cur];
+    if(slide) slide.scrollIntoView({behavior:'smooth', block:'nearest', inline:'start'});
+    dots.forEach(function(d, i){ d.classList.toggle('active', i === cur); });
+  }
+  prev.addEventListener('click', function(){ go(cur - 1); });
+  next.addEventListener('click', function(){ go(cur + 1); });
+  dots.forEach(function(d, i){ d.addEventListener('click', function(){ go(i); }); });
+  var t;
+  track.addEventListener('scroll', function(){
+    clearTimeout(t);
+    t = setTimeout(function(){
+      var w = track.clientWidth || 1;
+      var idx = Math.round(Math.abs(track.scrollLeft) / w);
+      cur = Math.max(0, Math.min(total - 1, idx));
+      dots.forEach(function(d, i){ d.classList.toggle('active', i === cur); });
+    }, 80);
+  }, {passive:true});
 })();
 </script>
 </body>
