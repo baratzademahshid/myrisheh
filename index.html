@@ -40,6 +40,7 @@ section{padding:6rem 0}
 .hdr-nav a.on{background:#ededeb;color:#171712}
 .hdr-cta{display:inline-flex;align-items:center;gap:.55rem;background:#2E1538;color:#fff;padding:.62rem 1.25rem;border-radius:999px;font-family:'AbarMidFaNum-Bold',sans-serif;font-size:.84rem;text-decoration:none;white-space:nowrap;transition:opacity .2s}
 .hdr-cta:hover{opacity:.88}
+.hdr-actions{display:flex;align-items:center;gap:.55rem}.hdr-lang{display:inline-flex;align-items:center;justify-content:center;padding:.52rem .88rem;border-radius:999px;border:1px solid rgba(24,24,20,.14);background:#fff;color:#171712;font-family:'AbarMidFaNum-Bold',sans-serif;font-size:.8rem;text-decoration:none;transition:background .2s,border-color .2s}.hdr-lang:hover{background:#f2f2ef;border-color:rgba(24,24,20,.28)}
 @media(max-width:860px){.hdr-in{padding:.7rem 1rem;flex-wrap:wrap}.hdr-nav{order:3;width:100%;justify-content:center;padding-top:.45rem;border-top:1px solid rgba(24,24,20,.06);gap:.2rem}.hdr-nav a{padding:.38rem .75rem;font-size:.82rem}.hdr-cta{padding:.5rem 1rem;font-size:.78rem}}
 
 .hero{min-height:calc(100svh - 68px);display:flex;align-items:center;text-align:center;color:var(--cream);position:relative;overflow:hidden;background:var(--plum)}
@@ -122,6 +123,9 @@ footer small{display:block;margin-top:2rem;opacity:.5;font-size:.75rem}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@myrisheh">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"ریشه","alternateName":"RISHEH","url":"https://myrisheh.com/","logo":"https://myrisheh.com/favicon.png","description":"زعفران تک‌خاستگاه از یک مزرعه در قلب ایران","sameAs":["https://instagram.com/myrisheh","https://x.com/myrisheh"]}</script>
+<link rel="alternate" hreflang="fa" href="https://myrisheh.com/">
+<link rel="alternate" hreflang="en" href="https://myrisheh.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://myrisheh.com/">
 </head>
 <body>
 <header class="site-header">
@@ -132,8 +136,9 @@ footer small{display:block;margin-top:2rem;opacity:.5;font-size:.75rem}
       <a href="story.html">داستان ریشه</a>
       <a href="story.html#origin-map-section">مزرعه</a>
       <a href="/#values">ارزش‌ها</a>
+      <a href="/blog/">وبلاگ</a>
     </nav>
-    <a class="hdr-cta" href="/#join">عضویت در لیست انتظار <span>←</span></a>
+    <div class="hdr-actions"><a class="hdr-lang" href="en/" hreflang="en" lang="en" aria-label="English">EN</a><a class="hdr-cta" href="/#join">عضویت در لیست انتظار <span>←</span></a></div>
   </div>
 </header>
 <section class="hero">
