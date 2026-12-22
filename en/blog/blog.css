@@ -444,3 +444,9 @@ img{display:block;max-width:100%;height:auto}
   .pull-quote{padding:1.2rem 1.25rem}
   .callout{padding:1.2rem 1.25rem}
 }
+
+.post-figure.is-contain img{
+  object-fit:contain;
+  background:#fff;
+  padding:.75rem;
+}
