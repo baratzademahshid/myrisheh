@@ -580,52 +580,73 @@ a{color:inherit;text-decoration:none}
   .closing-band{padding:0 0 3.2rem}
 }
 
+
+:root{--plum:#2E1538;--plum2:#4A2559;--lav:#E6DDF0;--red:#A8231B;--ink:#3A2442;--gold:#b98a3b;--off:#F8F6F2}
+html{scroll-behavior:smooth}
 .bp{max-width:1080px;margin:0 auto;padding:0 20px}
-.bp-hero{background:linear-gradient(160deg,var(--plum,#2E1538),#4A2559);color:#F8F6F2;padding:120px 0 64px;text-align:center}
+.bp-hero{background:linear-gradient(160deg,#2E1538,#4A2559);color:#F8F6F2;padding:120px 0 64px;text-align:center}
 .bp-badge{display:inline-block;border:1px solid rgba(185,138,59,.7);color:#e9cf9a;border-radius:99px;padding:6px 16px;font-size:.95rem}
 .bp-hero h1{font-size:clamp(1.9rem,5vw,3.1rem);margin:18px 0 10px;line-height:1.35;color:#fff}
-.bp-hero p{opacity:.88;max-width:640px;margin:0 auto 16px;line-height:1.9}
+.bp-hero p{opacity:.9;max-width:720px;margin:0 auto 16px;line-height:1.95;text-align:justify}
 .bp-acc{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.08);padding:8px 14px;border-radius:10px;font-size:.9rem;direction:ltr}
-.bp-sec{padding:56px 0}.bp-sec h2{color:#2E1538;font-size:clamp(1.5rem,3.5vw,2.1rem);margin:0 0 18px}
-.bp-cards{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:-40px}
+.bp-sec{padding:56px 0}.bp-sec h2,.bp-h2{color:#2E1538;font-size:clamp(1.5rem,3.5vw,2.1rem);margin:0 0 12px;line-height:1.4}
+.bp-sub{color:#4A2559;margin:0 0 24px;font-size:1.1rem}
+.bp-why{max-width:760px}.bp-why p{color:#3A2442;line-height:2;font-size:1.1rem;margin:0 0 14px}
+.bp-cards{display:grid;gap:18px;grid-template-columns:repeat(2,1fr);margin-top:0}
 .bp-card{background:#fff;border-radius:18px;padding:22px;box-shadow:0 10px 30px rgba(46,21,56,.10);border-top:4px solid #A8231B}
-.bp-card small{color:#b98a3b;font-weight:600}.bp-card .v{font-size:2.6rem;color:#A8231B;font-weight:700;line-height:1.1;margin:6px 0}
+.bp-card small{color:#b98a3b;font-weight:600;font-size:.95rem}.bp-card .v{font-size:2.6rem;color:#A8231B;font-weight:700;line-height:1.1;margin:6px 0}
+.bp-card.good{border-top-color:#2f6b2f}.bp-card.good .v{color:#2f6b2f}
 .bp-card .t{color:#3A2442;font-size:.95rem;line-height:1.8}
 .bar{position:relative;height:8px;background:#E6DDF0;border-radius:9px;margin:14px 0 6px;direction:ltr}
 .bar i{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,#b98a3b,#A8231B);border-radius:9px}
+.bp-card.good .bar i{background:linear-gradient(90deg,#7fae6e,#2f6b2f)}
 .bar b{position:absolute;top:-4px;width:2px;height:16px;background:#2E1538}
 .bar-l{display:flex;justify-content:space-between;font-size:.78rem;color:#4A2559;direction:ltr}
-.bp-pur{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
-.bp-pur div{background:#E6DDF0;border-radius:14px;padding:16px;text-align:center;color:#2E1538}
-.bp-pur strong{display:block;font-size:1.5rem;color:#2E1538}
-.bp-guide{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.bp-pur{display:grid;gap:12px;grid-template-columns:repeat(3,1fr);margin-top:18px}
+.bp-pur div{background:#E6DDF0;border-radius:14px;padding:14px;text-align:center;color:#2E1538}
+.bp-pur strong{display:block;font-size:1.3rem;color:#2E1538}
+.bp-guide{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:28px}
 .bp-guide div{background:#fff;border-radius:14px;padding:18px;line-height:1.9;color:#3A2442}
 .bp-guide h3{margin:0 0 6px;color:#A8231B;font-size:1.2rem}
 .bp-links a,.bp a.lnk{color:#A8231B;text-decoration:underline}
 .tbl{overflow-x:auto;background:#fff;border-radius:14px}
 .tbl table{width:100%;border-collapse:collapse;min-width:640px;font-size:.95rem}
-.tbl th,.tbl td{padding:10px 12px;border-bottom:1px solid #E6DDF0;text-align:start}
+.tbl th,.tbl td{padding:10px 12px;border-bottom:1px solid #E6DDF0;text-align:start;color:#3A2442}
 .tbl th{background:#2E1538;color:#F8F6F2;font-weight:600}.tbl td.ok{color:#2f6b2f;font-weight:600}
-.bp-cert{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
-.bp-cert a{display:block;background:#fff;border-radius:14px;padding:10px;text-align:center;color:#2E1538}
-.bp-cert img{width:100%;height:auto;border-radius:8px;border:1px solid #E6DDF0}
-.bp-meta{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
-.bp-meta div{border-inline-start:3px solid #b98a3b;padding:6px 12px}.bp-meta span{display:block;font-size:.85rem;color:#4A2559}
 .ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
-
-.bp-journey{padding:44px 0 12px}
-.bp-jgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
-.bp-step{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid rgba(46,21,56,.1);border-radius:14px;padding:18px 18px 16px;text-decoration:none;color:inherit;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease;position:relative}
-a.bp-step:hover{transform:translateY(-2px);border-color:rgba(185,138,59,.55);box-shadow:0 8px 24px rgba(46,21,56,.07)}
-.bp-step-num{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:999px;background:var(--lav);color:var(--plum);font-size:13px;font-weight:700;margin-bottom:2px}
-.bp-step h3{margin:0;font-size:17px;color:var(--plum);line-height:1.4}
-.bp-step p{margin:0;font-size:14px;color:var(--ink);opacity:.85;line-height:1.65}
-.bp-step-link{margin-top:auto;padding-top:8px;font-size:13px;color:var(--red);font-weight:600}
-.bp-step.is-final{background:linear-gradient(135deg,var(--plum),var(--plum2));color:#fff;border-color:transparent}
-.bp-step.is-final .bp-step-num{background:rgba(185,138,59,.25);color:#f3d8a0}
-.bp-step.is-final h3{color:#fff}
-.bp-step.is-final p{color:rgba(255,255,255,.84);opacity:1}
-@media(max-width:760px){.bp-jgrid{grid-template-columns:1fr}}
+.bp-journey{padding:48px 0 24px}
+.bp-jgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+.bp-step{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid rgba(46,21,56,.12);border-radius:14px;padding:18px;text-decoration:none;color:#3A2442;transition:transform .18s,border-color .18s,box-shadow .18s}
+a.bp-step:hover{transform:translateY(-2px);border-color:rgba(185,138,59,.6);box-shadow:0 8px 24px rgba(46,21,56,.08)}
+.bp-step-num{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:999px;background:#E6DDF0;color:#2E1538;font-size:13px;font-weight:700}
+.bp-step h3{margin:0;font-size:17px;color:#2E1538;line-height:1.4}
+.bp-step p{margin:0;font-size:14px;color:#3A2442;line-height:1.65}
+.bp-step-link{margin-top:auto;padding-top:8px;font-size:13px;color:#A8231B;font-weight:600}
+.bp-step.is-final{background:linear-gradient(135deg,#2E1538,#4A2559);border-color:transparent}
+.bp-step.is-final .bp-step-num{background:rgba(200,162,82,.28);color:#f3d8a0}
+.bp-step.is-final h3{color:#fff}.bp-step.is-final p{color:rgba(248,246,242,.86)}
+.cmp{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;direction:ltr;--p:50%;background:#fff;user-select:none;touch-action:pan-y}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.cmp .cmp-top{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.cmp .cmp-line{position:absolute;top:0;bottom:0;left:var(--p);width:2px;background:#2b1d14;transform:translateX(-1px);pointer-events:none}
+.cmp .cmp-knob{position:absolute;top:50%;left:var(--p);width:44px;height:44px;border-radius:50%;background:#2b1d14;color:#fff;display:flex;align-items:center;justify-content:center;transform:translate(-50%,-50%);font:600 15px sans-serif;pointer-events:none}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;touch-action:pan-y}
+.cmp .cmp-pill{position:absolute;bottom:16px;background:#2b1d14;color:#fff;border-radius:99px;padding:7px 16px;font-size:.92rem;pointer-events:none}
+.cmp .pl{left:16px}.cmp .pr{right:16px}
+.bpdoc{background:#2E1538;color:#F8F6F2;padding:72px 0}
+.bpdoc-g{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.bpdoc .bpeb{color:#C8A252;font-weight:600;font-size:.95rem}
+.bpdoc h2{color:#fff;font-size:clamp(2rem,5vw,3.2rem);margin:10px 0 14px;line-height:1.25}
+.bpdoc p{color:rgba(248,246,242,.85);line-height:1.9}
+.bpdoc dl{margin:22px 0}.bpdoc dl div{display:grid;grid-template-columns:150px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid rgba(248,246,242,.16)}
+.bpdoc dt{color:#C8A252;font-size:.88rem;font-weight:600}.bpdoc dd{margin:0;color:#F8F6F2}
+.bpdoc .bpnote{border-inline-start:2px solid #C8A252;padding:4px 16px;font-style:italic;color:rgba(248,246,242,.8);margin:20px 0}
+.bpdoc .bpbtn{display:inline-block;background:#C8A252;color:#2E1538;border-radius:99px;padding:13px 28px;font-weight:700;text-decoration:none}
+.bpdoc .bpalt{display:inline-block;margin-inline-start:16px;color:#e9cf9a;text-decoration:underline;font-size:.92rem}
+.bpdoc-img{display:block;max-height:none;background:#fff;border-radius:18px;padding:12px}.bpdoc-img img{width:100%;height:auto;display:block;border-radius:8px}
+.en .bpdoc .bpeb,.en .bpdoc dt{text-transform:uppercase;letter-spacing:.12em}
+.lab-foot{text-align:center;margin:14px 0 0;font-size:.95rem}.lab-foot a{color:#A8231B;text-decoration:underline}
+@media(max-width:760px){.bp-jgrid,.bp-cards,.bpdoc-g{grid-template-columns:1fr}.bp-pur{grid-template-columns:1fr}.bpdoc dl div{grid-template-columns:1fr;gap:2px}.cmp{aspect-ratio:4/3}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "شناسنامه بچ 05-C-86 زعفران ریشه", "url": "https://myrisheh.com/batch/05-c-86/", "description": "نتیجه کامل آزمایش زعفران ریشه، بچ 05-C-86 برداشت پاییز ۱۴۰۵ از آزمایشگاه معتبر NACI/Lab/2634: کروسین ۲۵۷٫۲، سافرانال ۳۸٫۸، پیکروکروسین ۹۳٫۲، رطوبت ۵٫۶٪ و بدون رنگ مصنوعی — مطابق استاندارد ملی ۲۵۹.", "inLanguage": "fa-IR", "datePublished": "2026-12-22", "isPartOf": {"@type": "WebSite", "name": "ریشه", "url": "https://myrisheh.com/"}, "primaryImageOfPage": "https://myrisheh.com/batch/05-c-86/certificate-fa.jpg"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "کروسین (قدرت رنگ‌دهی) یعنی چه؟", "acceptedAnswer": {"@type": "Answer", "text": "کروسین ترکیب رنگ‌دهنده زعفران است و در طول موج ۴۴۰ نانومتر سنجیده می‌شود. عدد بالاتر یعنی رنگ عمیق‌تر با مقدار کمتر زعفران. حداقل رشته‌ای ممتاز ۲۲۰ و درجه یک ISO 3632 حداقل ۲۰۰ است؛ این بچ ۲۵۷٫۲ است."}}, {"@type": "Question", "name": "سافرانال (عطر) یعنی چه؟", "acceptedAnswer": {"@type": "Answer", "text": "سافرانال عامل اصلی عطر زعفران است و در ۳۳۰ نانومتر سنجیده می‌شود. بازه مجاز ۲۰ تا ۵۰ است؛ کمتر یعنی عطر ضعیف و بیشتر معمولاً نشانه کهنگی یا فرایند نامناسب. این بچ ۳۸٫۸ است."}}, {"@type": "Question", "name": "پیکروکروسین (طعم) یعنی چه؟", "acceptedAnswer": {"@type": "Answer", "text": "پیکروکروسین طعم و تلخی اصیل زعفران را می‌سازد و در ۲۵۷ نانومتر سنجیده می‌شود. حداقل رشته‌ای ممتاز ۸۵ و درجه یک ISO 3632 حداقل ۷۰ است؛ این بچ ۹۳٫۲ است."}}, {"@type": "Question", "name": "رطوبت ۵٫۶٪ یعنی چه؟", "acceptedAnswer": {"@type": "Answer", "text": "رطوبت و مواد فرار تا ۱۰٪ مجاز است. رطوبت پایین یعنی زعفران اصولی خشک شده، ماندگاری بهتری دارد و پول رطوبت را نمی‌پردازید."}}]}]}</script>
 </head>
@@ -651,62 +672,10 @@ a.bp-step:hover{transform:translateY(-2px);border-color:rgba(185,138,59,.55);box
 <p>نمونه‌ی زعفران ریشه (آزمون‌شده در آزمایشگاه معتبر عمارت زعفران) با انطباق کامل در رده‌ی <strong>رشته‌ای ممتاز (Extra Class)</strong> مطابق استاندارد ملی <span class="ltr">INSO 259</span> قرار می‌گیرد. قدرت رنگ‌دهی و طعم اصیل این برداشت به‌شکل محسوسی بالاتر از کف استاندارد ممتاز و فراتر از درجه‌یک جهانی است و عطر آن دقیقاً در نقطه‌ی متعادل بازه‌ی مطلوب قرار دارد. رطوبت بسیار پایینِ نمونه، نشانه‌ی خشک‌شدن اصولی، ماندگاری بالا و نبودِ وزن اضافی ناشی از رطوبت است. منفی بودن کامل رنگ‌های مصنوعی و مواد خارجی محیطی، خلوص بالای سرِ کلاله و نبود هرگونه تقلب یا ناخالصی را تأیید می‌کند. در جمع‌بندی، بسته‌ای که به دست شما می‌رسد از نظر رنگ، عطر، خشک‌شدگی و خلوص در سطح صادراتی و ممتاز قرار دارد.</p>
 <span class="bp-acc">NACI/Lab/2634 · INSO 259-2 · 100% Consistent</span>
 </div></section>
-<section class="bp-journey"><div class="bp">
-<h2 class="bp-h2">مراحل آماده‌سازی هر بسته ریشه</h2>
-<div class="bp-jgrid">
-  <a class="bp-step" href="/blog/saffron-harvest-quality-factors/">
-    <span class="bp-step-num">۱</span>
-    <h3>برداشت</h3>
-    <p>از یک مزرعه در طرق‌رود در پاییز ۱۴۰۵</p>
-    <span class="bp-step-link">بیشتر بخوانید ←</span>
-  </a>
-  <a class="bp-step" href="/blog/hand-cleaned-saffron-luxury/">
-    <span class="bp-step-num">۲</span>
-    <h3>پاک کردن</h3>
-    <p>پاک‌شده با دست، بدون هیچ میانبری</p>
-    <span class="bp-step-link">بیشتر بخوانید ←</span>
-  </a>
-  <a class="bp-step" href="/blog/saffron-drying-methods-otoyi/">
-    <span class="bp-step-num">۳</span>
-    <h3>خشک کردن به روش اتویی</h3>
-    <p>بهترین روش خشک کردن زعفران</p>
-    <span class="bp-step-link">بیشتر بخوانید ←</span>
-  </a>
-  <a class="bp-step" href="/blog/saffron-lab-testing-authenticity/">
-    <span class="bp-step-num">۴</span>
-    <h3>آزمایشگاه</h3>
-    <p>مطابق استاندارد ایزو ۳۶۳۲ و استاندارد ملی ۲۵۹</p>
-    <span class="bp-step-link">بیشتر بخوانید ←</span>
-  </a>
-  <a class="bp-step" href="/blog/standard-saffron-packaging/">
-    <span class="bp-step-num">۵</span>
-    <h3>بسته‌بندی</h3>
-    <p>مطابق استاندارد جهانی بسته‌بندی برای زعفران</p>
-    <span class="bp-step-link">بیشتر بخوانید ←</span>
-  </a>
-  <div class="bp-step is-final">
-    <span class="bp-step-num">۶</span>
-    <h3>دستان شما</h3>
-    <p>زعفران تک‌خاستگاه و آزمون‌شده، آماده برای فنجان و سفره‌ی شما</p>
-  </div>
-</div>
-</div></section>
-<div class="bp"><div class="bp-cards"><div class="bp-card"><small>کروسین · قدرت رنگ‌دهی</small><div class="v ltr">257.2</div><div class="bar"><i style="width:85.7%"></i><b style="left:66.7%"></b><b style="left:73.3%"></b></div><div class="bar-l"><span>0</span><span>ISO I 200 · Extra 220</span><span>300</span></div><div class="t">بسیار بالاتر از حداقل رشته‌ای ممتاز (۲۲۰) و درجه یک ISO 3632 (۲۰۰).</div></div><div class="bp-card"><small>سافرانال · عطر</small><div class="v ltr">38.8</div><div class="bar"><i style="width:64.7%"></i><b style="left:33.3%"></b><b style="left:83.3%"></b></div><div class="bar-l"><span>0</span><span>20 — 50</span><span>60</span></div><div class="t">درست در میانه‌ی بازه‌ی طلایی ۲۰ تا ۵۰؛ عطری زنده و تازه.</div></div><div class="bp-card"><small>پیکروکروسین · طعم اصیل</small><div class="v ltr">93.2</div><div class="bar"><i style="width:77.7%"></i><b style="left:58.3%"></b><b style="left:70.8%"></b></div><div class="bar-l"><span>0</span><span>ISO I 70 · Extra 85</span><span>120</span></div><div class="t">بالاتر از حداقل رشته‌ای ممتاز (۸۵) و درجه یک ISO 3632 (۷۰).</div></div></div></div>
-<section class="bp-sec"><div class="bp"><h2>خلوص و سلامت</h2><div class="bp-pur">
-<div><strong class="ltr">5.6%</strong>رطوبت (مجاز تا ۱۰٪)</div><div><strong>منفی</strong>رنگ مصنوعی</div><div><strong class="ltr">&lt; 0.5%</strong>خامه متصل به کلاله</div><div><strong>منفی</strong>مواد خارجی محیطی</div></div></div></section>
-<section class="bp-sec" style="background:#fff8"><div class="bp"><h2>هر عدد یعنی چه؟</h2><div class="bp-guide">
+<section class="bp-journey"><div class="bp"><h2 class="bp-h2">مراحل آماده‌سازی هر بسته ریشه</h2><div class="bp-jgrid"><a class="bp-step" href="/blog/saffron-harvest-quality-factors/"><span class="bp-step-num">۱</span><h3>برداشت</h3><p>از یک مزرعه در طرق‌رود در پاییز ۱۴۰۵</p><span class="bp-step-link">بیشتر بخوانید ←</span></a><a class="bp-step" href="/blog/hand-cleaned-saffron-luxury/"><span class="bp-step-num">۲</span><h3>پاک کردن</h3><p>پاک‌شده با دست، بدون هیچ میانبری</p><span class="bp-step-link">بیشتر بخوانید ←</span></a><a class="bp-step" href="/blog/saffron-drying-methods-otoyi/"><span class="bp-step-num">۳</span><h3>خشک کردن به روش اتویی</h3><p>بهترین روش خشک کردن زعفران</p><span class="bp-step-link">بیشتر بخوانید ←</span></a><a class="bp-step" href="#why-lab"><span class="bp-step-num">۴</span><h3>آزمایشگاه</h3><p>مطابق استاندارد ایزو ۳۶۳۲ و استاندارد ملی ۲۵۹</p><span class="bp-step-link">مشاهده جزئیات ↓</span></a><a class="bp-step" href="/blog/standard-saffron-packaging/"><span class="bp-step-num">۵</span><h3>بسته‌بندی</h3><p>مطابق استاندارد جهانی بسته‌بندی برای زعفران</p><span class="bp-step-link">بیشتر بخوانید ←</span></a><div class="bp-step is-final"><span class="bp-step-num">۶</span><h3>دستان شما</h3><p>زعفران تک‌خاستگاه و آزمون‌شده، آماده برای فنجان و سفره‌ی شما</p></div></div></div></section><section class="bp-sec" id="why-lab" style="background:#fff8"><div class="bp bp-why"><h2>چرا انتشار نتیجه آزمایش برای ریشه مهم است؟</h2><p>زعفران، به‌خاطر کمیابی و ارزش بالایش، پرتقلب‌ترین ادویه‌ی جهان است؛ از رنگ مصنوعی و رطوبتی که فقط وزن می‌افزاید، تا آمیختن درجه‌های پایین‌تر یا گلرنگ با رشته‌های اصل.</p><p>در ریشه، اعتماد ادعایی روی برچسب نیست. می‌خواهیم هر رشته‌ای که در بسته‌تان دارید را بتوانید تا یک مزرعه در طرق‌رود دنبال کنید و سندِ مستقلِ آزمایشگاهی معتبر را درباره‌ی درجه، خلوص و اصالتش با چشم خودتان ببینید.</p></div></section><section class="bp-sec"><div class="bp"><h2>نتایج استثنایی زعفران ریشه</h2><p class="bp-sub">عددهایی که تفاوت ایجاد می‌کنند</p><div class="bp-cards"><div class="bp-card"><small>کروسین · قدرت رنگ‌دهی</small><div class="v ltr">257.2</div><div class="bar"><i style="width:85.7%"></i><b style="left:66.7%"></b><b style="left:73.3%"></b></div><div class="bar-l"><span>0</span><span>ISO I 200 · Extra 220</span><span>300</span></div><div class="t">بسیار بالاتر از حداقل رشته‌ای ممتاز (۲۲۰) و درجه یک ISO 3632 (۲۰۰).</div></div><div class="bp-card"><small>سافرانال · عطر</small><div class="v ltr">38.8</div><div class="bar"><i style="width:64.7%"></i><b style="left:33.3%"></b><b style="left:83.3%"></b></div><div class="bar-l"><span>0</span><span>20 — 50</span><span>60</span></div><div class="t">درست در میانه‌ی بازه‌ی طلایی ۲۰ تا ۵۰؛ عطری زنده و تازه.</div></div><div class="bp-card"><small>پیکروکروسین · طعم اصیل</small><div class="v ltr">93.2</div><div class="bar"><i style="width:77.7%"></i><b style="left:58.3%"></b><b style="left:70.8%"></b></div><div class="bar-l"><span>0</span><span>ISO I 70 · Extra 85</span><span>120</span></div><div class="t">بالاتر از حداقل رشته‌ای ممتاز (۸۵) و درجه یک ISO 3632 (۷۰).</div></div><div class="bp-card good"><small>رطوبت و مواد فرار</small><div class="v ltr">5.6%</div><div class="bar"><i style="width:46.7%"></i><b style="left:83.3%"></b></div><div class="bar-l"><span>0%</span><span>max 10%</span><span>12%</span></div><div class="t">هرچه کمتر، بهتر: بسیار پایین‌تر از سقف مجاز ۱۰٪؛ یعنی خشک‌شدن اصولی، ماندگاری بیشتر و پرداخت بهای زعفران خالص، نه وزن آب.</div></div></div><div class="bp-pur"><div><strong class="ltr">منفی</strong>رنگ مصنوعی</div><div><strong class="ltr">&lt; 0.5%</strong>خامه متصل</div><div><strong class="ltr">منفی</strong>مواد خارجی محیطی</div></div></div></section><section class="bp-sec" style="background:#fff8"><div class="bp"><h2>تفاوت را ببینید</h2><p class="bp-sub">اسلایدر را بکشید و رشته‌ای ممتاز ریشه را با زعفران درجه پایین‌تر بازار مقایسه کنید</p><div class="cmp" id="cmp"><img src="/batch/05-c-86/compare-lower-grade.jpg" alt="زعفران درجه پایین‌تر با رشته‌های شکسته و خامه زرد" width="1200" height="675" loading="lazy"><img class="cmp-top" src="/batch/05-c-86/compare-extra-class.jpg" alt="زعفران رشته‌ای ممتاز ریشه با رشته‌های بلند و قرمز عمیق" width="1200" height="675" loading="lazy"><span class="cmp-line"></span><span class="cmp-knob">‹ ›</span><span class="cmp-pill pl">رشته‌ای ممتاز ریشه</span><span class="cmp-pill pr">زعفران درجه پایین‌تر</span><input type="range" min="0" max="100" value="50" aria-label="مقایسه دو درجه زعفران"></div></div></section><script>(function(){var c=document.getElementById("cmp"),r=c.querySelector("input");function u(){c.style.setProperty("--p",r.value+"%")}r.addEventListener("input",u);u()})();</script><section class="bp-sec"><div class="bp"><h2>گزارش کامل زعفرانتان را بخوانید</h2><div class="tbl"><table><thead><tr><th>ردیف</th><th>ویژگی</th><th>نتیجه</th><th>حد مجاز</th><th>انطباق</th><th>روش آزمون</th></tr></thead><tbody><tr><td>1a</td><td>کروسین — قدرت رنگ‌دهی (440nm)</td><td><span class="ltr">257.20 ±0.12</span></td><td><span class="ltr">≥ 220</span></td><td class="ok">مطابق</td><td><span class="ltr">INSO 259-2</span></td></tr><tr><td>1b</td><td>سافرانال — عطر (330nm)</td><td><span class="ltr">38.80 ±0.12</span></td><td><span class="ltr">20–50</span></td><td class="ok">مطابق</td><td><span class="ltr">INSO 259-2</span></td></tr><tr><td>1c</td><td>پیکروکروسین — طعم (257nm)</td><td><span class="ltr">93.20 ±0.20</span></td><td><span class="ltr">≥ 85</span></td><td class="ok">مطابق</td><td><span class="ltr">INSO 259-2</span></td></tr><tr><td>2</td><td>رطوبت و مواد فرار</td><td><span class="ltr">5.60% ±0.04</span></td><td><span class="ltr">≤ 10%</span></td><td class="ok">مطابق</td><td><span class="ltr">INSO 259-2</span></td></tr><tr><td>3</td><td>رنگ‌های مصنوعی اسیدی</td><td><span class="ltr">منفی</span></td><td><span class="ltr">منفی</span></td><td class="ok">مطابق</td><td><span class="ltr">INSO 259-2</span></td></tr><tr><td>4</td><td>خاکستر کل (بر پایه ماده خشک)</td><td><span class="ltr">4.20% ±0.04</span></td><td><span class="ltr">≤ 5.5%</span></td><td class="ok">مطابق</td><td><span class="ltr">INSO 1197</span></td></tr><tr><td>5</td><td>عصاره محلول در آب سرد (ماده خشک)</td><td><span class="ltr">63.30% ±0.08</span></td><td><span class="ltr">≤ 65%</span></td><td class="ok">مطابق</td><td><span class="ltr">ISIRI 12185</span></td></tr><tr><td>6</td><td>مواد خارجی مربوط به گیاه</td><td><span class="ltr">< 0.1%</span></td><td><span class="ltr">≤ 0.1%</span></td><td class="ok">مطابق</td><td><span class="ltr">INSO 259-2</span></td></tr><tr><td>7</td><td>مواد خارجی مربوط به محیط</td><td><span class="ltr">منفی</span></td><td><span class="ltr">منفی</span></td><td class="ok">مطابق</td><td><span class="ltr">INSO 259-2</span></td></tr><tr><td>8</td><td>درصد جرمی خامه متصل به کلاله</td><td><span class="ltr">< 0.5%</span></td><td><span class="ltr">≤ 0.5%</span></td><td class="ok">مطابق</td><td><span class="ltr">INSO 259-2</span></td></tr></tbody></table></div>
+<p>نتیجه آزمون با استاندارد ملی <span class="ltr">INSO 259-1</span> مطابقت دارد (<span class="ltr">pc% = 100%</span>). وزن نمونه: <span class="ltr">8.21 g</span> · شماره مدرک <span class="ltr">LQM-F-44-00</span></p><h2>هر عدد یعنی چه؟</h2><div class="bp-guide">
 <div><h3>کروسین (قدرت رنگ‌دهی) یعنی چه؟</h3>کروسین ترکیب رنگ‌دهنده زعفران است و در طول موج ۴۴۰ نانومتر سنجیده می‌شود. عدد بالاتر یعنی رنگ عمیق‌تر با مقدار کمتر زعفران. حداقل رشته‌ای ممتاز ۲۲۰ و درجه یک ISO 3632 حداقل ۲۰۰ است؛ این بچ ۲۵۷٫۲ است.</div><div><h3>سافرانال (عطر) یعنی چه؟</h3>سافرانال عامل اصلی عطر زعفران است و در ۳۳۰ نانومتر سنجیده می‌شود. بازه مجاز ۲۰ تا ۵۰ است؛ کمتر یعنی عطر ضعیف و بیشتر معمولاً نشانه کهنگی یا فرایند نامناسب. این بچ ۳۸٫۸ است.</div><div><h3>پیکروکروسین (طعم) یعنی چه؟</h3>پیکروکروسین طعم و تلخی اصیل زعفران را می‌سازد و در ۲۵۷ نانومتر سنجیده می‌شود. حداقل رشته‌ای ممتاز ۸۵ و درجه یک ISO 3632 حداقل ۷۰ است؛ این بچ ۹۳٫۲ است.</div><div><h3>رطوبت ۵٫۶٪ یعنی چه؟</h3>رطوبت و مواد فرار تا ۱۰٪ مجاز است. رطوبت پایین یعنی زعفران اصولی خشک شده، ماندگاری بهتری دارد و پول رطوبت را نمی‌پردازید.</div></div>
-<p class="bp-links">بیشتر بخوانید: <a href="/blog/crocin-safranal-picrocrocin/">کروسین، سافرانال و پیکروکروسین</a> · <a href="/blog/iso-3632-saffron-standard/">استاندارد ISO 3632 زعفران</a> · <a href="/blog/how-to-identify-real-saffron/">تشخیص زعفران اصل</a></p></div></section>
-<section class="bp-sec"><div class="bp"><h2>جدول کامل نتایج آزمون</h2><div class="tbl"><table><thead><tr><th>ردیف</th><th>ویژگی</th><th>نتیجه</th><th>حد مجاز</th><th>انطباق</th><th>روش آزمون</th></tr></thead><tbody><tr><td>1a</td><td>کروسین — قدرت رنگ‌دهی (440nm)</td><td><span class="ltr">257.20 ±0.12</span></td><td><span class="ltr">≥ 220</span></td><td class="ok">مطابق</td><td><span class="ltr">INSO 259-2</span></td></tr><tr><td>1b</td><td>سافرانال — عطر (330nm)</td><td><span class="ltr">38.80 ±0.12</span></td><td><span class="ltr">20–50</span></td><td class="ok">مطابق</td><td><span class="ltr">INSO 259-2</span></td></tr><tr><td>1c</td><td>پیکروکروسین — طعم (257nm)</td><td><span class="ltr">93.20 ±0.20</span></td><td><span class="ltr">≥ 85</span></td><td class="ok">مطابق</td><td><span class="ltr">INSO 259-2</span></td></tr><tr><td>2</td><td>رطوبت و مواد فرار</td><td><span class="ltr">5.60% ±0.04</span></td><td><span class="ltr">≤ 10%</span></td><td class="ok">مطابق</td><td><span class="ltr">INSO 259-2</span></td></tr><tr><td>3</td><td>رنگ‌های مصنوعی اسیدی</td><td><span class="ltr">منفی</span></td><td><span class="ltr">منفی</span></td><td class="ok">مطابق</td><td><span class="ltr">INSO 259-2</span></td></tr><tr><td>4</td><td>خاکستر کل (بر پایه ماده خشک)</td><td><span class="ltr">4.20% ±0.04</span></td><td><span class="ltr">≤ 5.5%</span></td><td class="ok">مطابق</td><td><span class="ltr">INSO 1197</span></td></tr><tr><td>5</td><td>عصاره محلول در آب سرد (ماده خشک)</td><td><span class="ltr">63.30% ±0.08</span></td><td><span class="ltr">≤ 65%</span></td><td class="ok">مطابق</td><td><span class="ltr">ISIRI 12185</span></td></tr><tr><td>6</td><td>مواد خارجی مربوط به گیاه</td><td><span class="ltr">< 0.1%</span></td><td><span class="ltr">≤ 0.1%</span></td><td class="ok">مطابق</td><td><span class="ltr">INSO 259-2</span></td></tr><tr><td>7</td><td>مواد خارجی مربوط به محیط</td><td><span class="ltr">منفی</span></td><td><span class="ltr">منفی</span></td><td class="ok">مطابق</td><td><span class="ltr">INSO 259-2</span></td></tr><tr><td>8</td><td>درصد جرمی خامه متصل به کلاله</td><td><span class="ltr">< 0.5%</span></td><td><span class="ltr">≤ 0.5%</span></td><td class="ok">مطابق</td><td><span class="ltr">INSO 259-2</span></td></tr></tbody></table></div>
-<p>نتیجه آزمون با استاندارد ملی <span class="ltr">INSO 259-1</span> مطابقت دارد (<span class="ltr">pc% = 100%</span>). وزن نمونه: <span class="ltr">8.21 g</span> · شماره مدرک <span class="ltr">LQM-F-44-00</span></p></div></section>
-<section class="bp-sec"><div class="bp"><h2>تصویر اصل گواهی آزمایش</h2><div class="bp-cert">
-<a href="/batch/05-c-86/certificate-fa.jpg" target="_blank" rel="noopener"><img src="/batch/05-c-86/certificate-fa.jpg" alt="گواهی آزمایش زعفران ریشه بچ 05-C-86 — نسخه فارسی" loading="lazy" width="1200" height="1580">نسخه فارسی · مشاهده در اندازه کامل</a>
-<a href="/batch/05-c-86/certificate-en.jpg" target="_blank" rel="noopener"><img src="/batch/05-c-86/certificate-en.jpg" alt="RISHEH saffron batch 05-C-86 lab certificate — English" loading="lazy" width="1200" height="1580">نسخه انگلیسی · مشاهده در اندازه کامل</a></div>
-<p style="font-size:.85rem;opacity:.7">آدرس شخصی مشتری برای حفظ حریم خصوصی از تصویر حذف شده است.</p></div></section>
-<section class="bp-sec"><div class="bp"><h2>خاستگاه و مشخصات بچ</h2><div class="bp-meta">
-<div><span>خاستگاه</span>طرق‌رود، دامنه‌های کوهستان کرکس</div><div><span>کد نمونه</span><b class="ltr">05-C-86</b></div><div><span>نوع</span>رشته‌ای ممتاز</div>
-<div><span>دریافت و شروع آزمون</span><b class="ltr">1405/09/26</b></div><div><span>صدور نتیجه</span><b class="ltr">1405/10/01</b></div><div><span>آزمایشگاه</span>امید آزما عمارت زعفران · <b class="ltr">NACI/Lab/2634</b></div></div>
-<p><a class="lnk" href="/story.html">داستان مزرعه طرق‌رود ←</a></p></div></section>
+<p class="bp-links">بیشتر بخوانید: <a href="/blog/crocin-safranal-picrocrocin/">کروسین، سافرانال و پیکروکروسین</a> · <a href="/blog/iso-3632-saffron-standard/">استاندارد ISO 3632 زعفران</a> · <a href="/blog/how-to-identify-real-saffron/">تشخیص زعفران اصل</a></p></div></section><section class="bpdoc"><div class="bp bpdoc-g"><div><span class="bpeb">سند اصلی آزمایشگاه</span><h2>اصل گواهی را ببینید.</h2><p>تصویر کامل برگه آزمایش رسمی را در کنار این بخش می‌بینید تا بتوانید تمام اعداد این صفحه را با سند اصلی تطبیق دهید.</p><dl><div><dt>مرجع صادرکننده</dt><dd>شرکت امید آزما عمارت زعفران (مشهد) · <span class="ltr">NACI/Lab/2634</span></dd></div><div><dt>کد نمونه</dt><dd><span class="ltr">05-C-86</span> · رشته‌ای ممتاز</dd></div><div><dt>نام تجاری</dt><dd>ریشه (متقاضی: خانم مهشید برات‌زاده)</dd></div><div><dt>تاریخ آزمون و صدور</dt><dd>۲۶ آذر تا ۱ دی ۱۴۰۵</dd></div><div><dt>استاندارد مرجع</dt><dd>استاندارد ملی ایران <span class="ltr">INSO 259-1</span> و <span class="ltr">INSO 259-2</span></dd></div></dl><p class="bpnote">یادداشت گواهی: این نتیجه صرفاً مربوط به نمونه ارسال‌شده از بچ <span class="ltr">05-C-86</span> است.</p><a class="bpbtn" href="/batch/05-c-86/certificate-fa.jpg" target="_blank" rel="noopener">مشاهده گواهی در اندازه کامل</a><a class="bpalt" href="/batch/05-c-86/certificate-en.jpg" target="_blank" rel="noopener">نسخه انگلیسی گواهی</a></div><a class="bpdoc-img" href="/batch/05-c-86/certificate-fa.jpg" target="_blank" rel="noopener"><img src="/batch/05-c-86/certificate-fa.jpg" alt="گواهی آزمایش زعفران ریشه بچ 05-C-86" width="1200" height="1580" loading="lazy"></a></div></section>
 </main>
 <section class="closing-band">
   <div class="container">
@@ -716,5 +685,6 @@ a.bp-step:hover{transform:translateY(-2px);border-color:rgba(185,138,59,.55);box
     </div>
   </div>
 </section>
+<footer style="padding:24px 0"><p class="lab-foot" style="text-align:center;margin:14px 0;font-size:.95rem"><a href="/batch/05-c-86/" style="color:#A8231B;text-decoration:underline">نتیجه آزمایش</a></p></footer>
 </body>
 </html>
