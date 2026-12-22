@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-23",
+  "source": "torob-mcp tb_search",
+  "queries": {
+    "زعفران سحرخیز 4.608": {
+      "error": "Torob's bot protection (HTTP 490) is asking for a CAPTCHA and blocks this IP. No requests will be sent for 30 more minute(s); wait that long or set TOROB_MCP_PROXY to another proxy (ideally an Iranian residential exit). This server does not solve CAPTCHAs. Install torob-mcp[browser] and run `patchright install chromium` to let a headless browser try."
+    },
+    "زعفران مصطفوی 4.608": {
+      "error": "Torob's bot protection (HTTP 490) is asking for a CAPTCHA and blocks this IP. No requests will be sent for 30 more minute(s); wait that long or set TOROB_MCP_PROXY to another proxy (ideally an Iranian residential exit). This server does not solve CAPTCHAs."
+    },
+    "زعفران عاقله": {
+      "error": "Torob's bot protection (HTTP 490) is asking for a CAPTCHA and blocks this IP. No requests will be sent for 30 more minute(s); wait that long or set TOROB_MCP_PROXY to another proxy (ideally an Iranian residential exit). This server does not solve CAPTCHAs."
+    },
+    "زعفران بهرامن یک مثقال": {
+      "error": "Torob's bot protection (HTTP 490) is asking for a CAPTCHA and blocks this IP. No requests will be sent for 30 more minute(s); wait that long or set TOROB_MCP_PROXY to another proxy (ideally an Iranian residential exit). This server does not solve CAPTCHAs."
+    }
+  }
+}

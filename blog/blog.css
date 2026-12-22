@@ -463,3 +463,55 @@ img{display:block;max-width:100%;height:auto}
   background:#fff;
   padding:.75rem;
 }
+
+/* Clickable Quality Journey Next-Step Card */
+a.callout.callout-next{
+  display:block;
+  font-weight:400!important;
+  border-bottom:1px solid rgba(168,35,27,.18)!important;
+  padding:1.35rem 1.5rem!important;
+  border-radius:18px!important;
+  text-decoration:none;
+  color:inherit;
+  cursor:pointer;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease,background .2s ease;
+  border:1px solid rgba(168,35,27,.18);
+  background:#faf8f5;
+}
+a.callout.callout-next:hover{
+  transform:translateY(-2px);
+  border-color:#A8231B;
+  box-shadow:0 12px 28px rgba(168,35,27,.10);
+  background:#fff;
+}
+a.callout.callout-next .callout-title{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  color:#A8231B;
+}
+a.callout.callout-next .callout-cta{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  margin-top:10px;
+  font-size:.9rem;
+  font-weight:700;
+  color:#A8231B;
+}
+
+/* Unified Landing-Page Footer */
+footer.risheh-footer{text-align:center;padding:4rem 1.5rem 3rem;background:transparent;border-top:1px solid rgba(24,24,20,.08);color:#171712}
+footer.risheh-footer .tag{font-family:'AbarMidFaNum-Regular','Abar Mid FaNum',sans-serif;font-size:1.8rem;color:#2E1538;margin:0 0 .35rem;line-height:1.4}
+html[lang="en"] footer.risheh-footer .tag{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.95rem;font-weight:500}
+footer.risheh-footer .sub{margin:0;color:#696963;font-size:.95rem}
+footer.risheh-footer nav{display:flex;flex-wrap:wrap;gap:1.4rem;justify-content:center;margin-top:1.4rem;font-size:.9rem;direction:ltr}
+footer.risheh-footer nav a{display:inline-flex;width:2.6rem;height:2.6rem;align-items:center;justify-content:center;border:1px solid rgba(46,21,56,.25);border-radius:50%;color:#2E1538;transition:all .3s;text-decoration:none}
+footer.risheh-footer nav a:hover{background:#A8231B;border-color:#A8231B;color:#fff}
+footer.risheh-footer small{display:block;margin-top:2rem;opacity:.55;font-size:.75rem;color:#171712}
+footer.risheh-footer .lab-foot{text-align:center;margin:14px 0 0;font-size:.95rem}
+footer.risheh-footer .lab-foot a{color:#A8231B;text-decoration:underline}
+
+a.callout.callout-next p{font-weight:400!important;color:#3a3a35!important;margin:.4rem 0 0!important;text-decoration:none!important}
+a.callout.callout-next p.callout-title{font-weight:700!important;color:#A8231B!important;margin:0!important}
