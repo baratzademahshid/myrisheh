@@ -465,11 +465,46 @@ a.bp-step:hover{transform:translateY(-2px);border-color:rgba(185,138,59,.6);box-
 .bp-hero h1{margin:0 auto!important;max-width:780px;text-shadow:0 2px 18px rgba(0,0,0,.35)}
 @media(max-width:640px){.bp-hero{padding:68px 0 64px!important}}
 
-/* Saffron crimson theme override */
-.bp-hero{background:linear-gradient(180deg,rgba(154,48,36,.62),rgba(120,37,28,.80)),url('/batch/05-c-86/hero-bg.jpg') center/cover no-repeat!important}
-.bp-step.is-final{background:linear-gradient(135deg,#9a3024,#78251c)!important}
-.bp-doc{background:#9a3024!important}
-.bp-doc-btn{color:#78251c!important}
+
+/* Unified RISHEH site palette (matches story.html & blog/blog.css) */
+:root{
+  --bg:#f5f5f7;
+  --surface:#ffffff;
+  --surface-warm:#faf8f5;
+  --cream:#faf8f5;
+  --ink:#171712;
+  --muted:#696963;
+  --gold:#b98a3b;
+  --plum:#2E1538;
+  --plum2:#4A2559;
+  --red:#A8231B;
+  --lav:#faf8f5;
+  --line:rgba(24,24,20,.08);
+  --line-strong:rgba(24,24,20,.14);
+}
+body{background:var(--bg)!important;color:var(--ink)!important}
+header .cta, .nav-cta, a.cta{background:#2E1538!important;color:#fff!important}
+.bp-hero{background:linear-gradient(180deg,rgba(23,23,18,.52),rgba(23,23,18,.72)),url('/batch/05-c-86/hero-bg.jpg') center/cover no-repeat!important}
+.bp-h2, .bp-sec h2, .bp-step h3, .bp-card h3, .bp-exp-card h3, .bp-why h2{color:var(--ink)!important}
+.bp-step{background:var(--surface)!important;border:1px solid var(--line)!important;box-shadow:0 10px 35px rgba(24,24,18,.045)}
+a.bp-step:hover{border-color:rgba(185,138,59,.5)!important;box-shadow:0 12px 32px rgba(24,24,18,.08)!important}
+.bp-step-num{background:var(--surface-warm)!important;color:var(--gold)!important;border:1px solid rgba(185,138,59,.28)}
+.bp-step-link{color:var(--gold)!important}
+.bp-step.is-final{background:#171712!important;color:#fff!important;border-color:#171712!important}
+.bp-step.is-final .bp-step-num{background:rgba(185,138,59,.2)!important;color:#e8c98a!important;border-color:rgba(185,138,59,.35)!important}
+.bp-step.is-final h3{color:#fff!important}
+.bp-step.is-final p{color:rgba(255,255,255,.78)!important}
+.bp-purity-item, .bp-pill, .bp-badge-card, .bp-pur > div{background:var(--surface-warm)!important;border:1px solid var(--line)!important;color:var(--ink)!important}
+.bp-card, .bp-exp-card, .bp-why-box{background:var(--surface)!important;border-color:var(--line)!important}
+.bp-card .num, .bp-val{color:var(--red)!important}
+.bp-table th, table thead th{background:#faf8f5!important;color:var(--ink)!important;border-bottom:1px solid var(--line-strong)!important}
+.bp-table td, table tbody td{color:var(--ink)!important;border-color:var(--line)!important}
+.bp-doc{background:#171712!important;color:#fff!important}
+.bp-doc h2{color:#fff!important}
+.bp-doc-eyebrow, .bp-doc .eyebrow{color:#d4ab62!important}
+.bp-doc-btn{background:#b98a3b!important;color:#171712!important}
+.bp-doc-btn:hover{background:#cca052!important}
+
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "RISHEH Saffron Batch 05-C-86 Lab Report", "url": "https://myrisheh.com/en/batch/05-c-86/", "description": "Full lab results for RISHEH saffron batch 05-C-86 (Autumn 1405 harvest), tested by NACI-accredited lab NACI/Lab/2634: crocin 257.2, safranal 38.8, picrocrocin 93.2, moisture 5.6%, no artificial colorants. Complies with INSO 259.", "inLanguage": "en", "datePublished": "2026-12-22", "isPartOf": {"@type": "WebSite", "name": "RISHEH", "url": "https://myrisheh.com/"}, "primaryImageOfPage": "https://myrisheh.com/batch/05-c-86/certificate-en.jpg?v=2"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does crocin (colouring strength) mean?", "acceptedAnswer": {"@type": "Answer", "text": "Crocin is the pigment that gives saffron its colour, measured at 440 nm. Higher means deeper colour from fewer threads. Extra Class requires at least 220 and ISO 3632 Grade I at least 200; this batch measured 257.2."}}, {"@type": "Question", "name": "What does safranal (aroma) mean?", "acceptedAnswer": {"@type": "Answer", "text": "Safranal is the main aroma compound, measured at 330 nm. The accepted range is 20–50: below means weak aroma, above often signals age or poor processing. This batch measured 38.8."}}, {"@type": "Question", "name": "What does picrocrocin (flavour) mean?", "acceptedAnswer": {"@type": "Answer", "text": "Picrocrocin gives saffron its authentic, slightly bitter taste, measured at 257 nm. Extra Class requires at least 85 and ISO 3632 Grade I at least 70; this batch measured 93.2."}}, {"@type": "Question", "name": "What does 5.6% moisture mean?", "acceptedAnswer": {"@type": "Answer", "text": "Moisture and volatile matter may be up to 10%. Low moisture means properly dried saffron that keeps longer — you pay for saffron, not water."}}]}]}</script>
 </head>
