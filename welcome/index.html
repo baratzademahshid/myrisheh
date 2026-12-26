@@ -43,7 +43,7 @@ img{display:block;max-width:100%}
 
 /* Blooming crocus video stage */
 .bloom-stage{position:relative;z-index:2;width:100%;height:56svh;min-height:320px;margin-top:auto;pointer-events:none;overflow:hidden;will-change:transform;-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 10%);mask-image:linear-gradient(to bottom,transparent 0%,#000 10%)}
-.bloom-rise{position:absolute;inset:0;transform:translateY(16%);animation:bloomRise 1.35s cubic-bezier(0.22,1,0.36,1) .05s forwards}
+.bloom-rise{position:absolute;inset:0;transform:translate3d(0,8%,0);will-change:transform;transition:transform 1.4s cubic-bezier(0.22,1,0.36,1)}.bloom-rise.playing{transform:translate3d(0,0,0)}
 .bloom-video,.bloom-fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:14% bottom;display:block;pointer-events:none}
 .bloom-fallback{display:none}
 
@@ -179,6 +179,7 @@ footer.risheh-footer .lab-foot a{color:#A8231B;text-decoration:underline}
 .closing-line .risheh-word{color:var(--red);font-weight:700}
 @media(max-width:760px){.closing-line{white-space:normal}}
 </style>
+<link rel="preload" as="video" href="assets/crocus-bloom.mp4?v=2" type="video/mp4">
 <link rel="canonical" href="https://myrisheh.com/welcome/">
 <link rel="icon" type="image/png" href="/favicon.png">
 <meta name="theme-color" content="#7DBFDD">
@@ -223,9 +224,8 @@ footer.risheh-footer .lab-foot a{color:#A8231B;text-decoration:underline}
   </div>
   <div class="bloom-stage" aria-hidden="true">
     <div class="bloom-rise" id="bloomRise">
-      <video class="bloom-video" id="bloomVideo" autoplay muted playsinline preload="auto" poster="assets/crocus-start.webp">
-        <source src="assets/crocus-bloom.mp4" type="video/mp4">
-        <source src="assets/crocus-bloom.webm" type="video/webm">
+      <video class="bloom-video" id="bloomVideo" autoplay muted playsinline preload="auto" poster="assets/crocus-start.webp?v=2">
+        <source src="assets/crocus-bloom.mp4?v=2" type="video/mp4">
       </video>
       <img class="bloom-fallback" src="assets/crocus-end.webp" alt="" width="1600" height="1000">
     </div>
@@ -393,15 +393,17 @@ fetch(f.action,{method:'POST',mode:'no-cors',body:new FormData(f)}).finally(()=>
   const showBtn = () => btn && btn.classList.add('show');
   vid.addEventListener('ended', showBtn);
   setTimeout(showBtn, 3200);
-  const tryPlay = () => { const p = vid.play(); if(p && p.catch) p.catch(()=>{}); };
+  const startRise = () => { if(rise) rise.classList.add('playing'); };
+  vid.addEventListener('playing', startRise);
+  const tryPlay = () => { const p = vid.play(); if(p && p.catch) p.catch(startRise); };
   if(vid.readyState >= 2) tryPlay(); else vid.addEventListener('canplay', tryPlay, {once:true});
+  setTimeout(startRise, 1200);
   if(btn){
     btn.addEventListener('click', () => {
       btn.classList.remove('show');
       if(rise){
-        rise.style.animation = 'none';
+        rise.classList.remove('playing');
         void rise.offsetWidth;
-        rise.style.animation = '';
       }
       vid.currentTime = 0;
       tryPlay();
