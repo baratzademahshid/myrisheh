@@ -14,7 +14,7 @@
 <style>
 @font-face{font-family:"AbarMidFaNum-Regular";src:url("/fonts/AbarMidFaNum-Regular.woff2") format("woff2"),url("/fonts/AbarMidFaNum-Regular.woff") format("woff");font-display:swap}
 @font-face{font-family:"AbarMidFaNum-Bold";src:url("/fonts/AbarMidFaNum-Bold.woff2") format("woff2"),url("/fonts/AbarMidFaNum-Bold.woff") format("woff");font-display:swap}
-:root{--sky:#7DBFDD;--cream:#FFFFFF;--paper:#FFFFFF;--plum:#2E1538;--plum2:#4A2559;--red:#A8231B;--gold:#b98a3b;--ink:#3A2442;--muted:#6d5f72}
+:root{--sky:#7CBDDE;--cream:#FFFFFF;--paper:#FFFFFF;--plum:#2E1538;--plum2:#4A2559;--red:#A8231B;--gold:#b98a3b;--ink:#3A2442;--muted:#6d5f72}
 *{box-sizing:border-box;margin:0;padding:0;letter-spacing:0}
 html{scroll-behavior:smooth}
 body{font-family:'AbarMidFaNum-Regular',sans-serif;font-weight:400;background:var(--cream);color:var(--ink);font-size:1.08rem;line-height:2.05;-webkit-font-smoothing:antialiased}
@@ -43,7 +43,7 @@ img{display:block;max-width:100%}
 
 /* Blooming crocus video stage */
 .bloom-stage{position:relative;z-index:2;width:100%;height:56svh;min-height:320px;margin-top:auto;pointer-events:none;overflow:hidden;will-change:transform;-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 10%);mask-image:linear-gradient(to bottom,transparent 0%,#000 10%)}
-.bloom-rise{position:absolute;inset:0;transform:translate3d(0,58%,0);opacity:0;will-change:transform,opacity;transition:transform 1.65s cubic-bezier(0.16,1,0.3,1),opacity .26s ease-out}.bloom-rise.playing{transform:translate3d(0,0,0);opacity:1}
+.bloom-rise{position:absolute;inset:0;transform:translate3d(0,58%,0);opacity:0;will-change:transform,opacity;transition:transform 1.65s cubic-bezier(0.16,1,0.3,1),opacity .26s ease-out;-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 18%);mask-image:linear-gradient(to bottom,transparent 0%,#000 18%)}.bloom-rise.playing{transform:translate3d(0,0,0);opacity:1}
 .bloom-video,.bloom-fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:14% bottom;display:block;pointer-events:none}
 .bloom-fallback{display:none}
 
@@ -182,7 +182,7 @@ footer.risheh-footer .lab-foot a{color:#A8231B;text-decoration:underline}
 <link rel="preload" as="video" href="assets/crocus-bloom.mp4?v=3" type="video/mp4">
 <link rel="canonical" href="https://myrisheh.com/welcome/">
 <link rel="icon" type="image/png" href="/favicon.png">
-<meta name="theme-color" content="#7DBFDD">
+<meta name="theme-color" content="#7CBDDE">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fa_IR">
 <meta property="og:site_name" content="ریشه">
