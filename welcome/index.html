@@ -14,7 +14,7 @@
 <style>
 @font-face{font-family:"AbarMidFaNum-Regular";src:url("/fonts/AbarMidFaNum-Regular.woff2") format("woff2"),url("/fonts/AbarMidFaNum-Regular.woff") format("woff");font-display:swap}
 @font-face{font-family:"AbarMidFaNum-Bold";src:url("/fonts/AbarMidFaNum-Bold.woff2") format("woff2"),url("/fonts/AbarMidFaNum-Bold.woff") format("woff");font-display:swap}
-:root{--sky:#97C6E2;--cream:#FAF8F5;--paper:#FFFDFB;--plum:#2E1538;--plum2:#4A2559;--red:#A8231B;--gold:#b98a3b;--ink:#3A2442;--muted:#6d5f72}
+:root{--sky:#7DBFDD;--cream:#FAF8F5;--paper:#FFFDFB;--plum:#2E1538;--plum2:#4A2559;--red:#A8231B;--gold:#b98a3b;--ink:#3A2442;--muted:#6d5f72}
 *{box-sizing:border-box;margin:0;padding:0;letter-spacing:0}
 html{scroll-behavior:smooth}
 body{font-family:'AbarMidFaNum-Regular',sans-serif;font-weight:400;background:var(--cream);color:var(--ink);font-size:1.08rem;line-height:2.05;-webkit-font-smoothing:antialiased}
@@ -24,39 +24,45 @@ img{display:block;max-width:100%}
 .wrap{max-width:42rem;margin:0 auto;padding:0 1.4rem}
 
 /* ---------- hero ---------- */
-.hero{position:relative;height:100svh;min-height:640px;background:var(--sky);overflow:hidden;color:#171712}
-.brand{position:absolute;top:1.3rem;right:1.5rem;z-index:5;font-family:'AbarMidFaNum-Bold',sans-serif;font-size:1.45rem;line-height:1;color:#171712;opacity:.9}
-.art{position:absolute;z-index:2;pointer-events:none;transform:scaleX(-1);aspect-ratio:1466/972}
-.art .rise,.art .sway{position:absolute;inset:0}
-.art img{position:absolute;inset:0;width:100%;height:100%;max-width:none}
-.art .rise{animation:rise 1000ms linear(0, 0.040 3.6%, 0.135 7.1%, 0.259 10.7%, 0.392 14.3%, 0.522 17.9%, 0.639 21.4%, 0.739 25%, 0.822 28.6%, 0.888 32.1%, 0.938 35.7%, 0.974 39.3%, 0.999 42.9%, 1.015 46.4%, 1.024 50%, 1.028 53.6%, 1.028 57.1%, 1.026 60.7%, 1.023 64.3%, 1.020 67.9%, 1.016 71.4%, 1.012 75%, 1.009 78.6%, 1.007 82.1%, 1.004 85.7%, 1.003 89.3%, 1.001 92.9%, 1.000 96.4%, 1) both}
-.art .bg{animation-delay:80ms}
-.art .fg{animation-delay:260ms}
-.art .sway{transform-origin:50% 100%;animation:sway 7s ease-in-out 1.5s infinite alternate}
-@keyframes rise{from{transform:translateY(100%)}to{transform:translateY(0)}}
-@keyframes sway{from{transform:rotate(-.6deg)}to{transform:rotate(.6deg)}}
-/* mobile: enlarge artwork so the flower cluster fills the bottom */
-.art{height:66svh;bottom:0;left:0}
-@media(min-width:900px){
-  .art{height:94svh;width:auto;left:0;bottom:0;transform:scaleX(-1)}
-}
-.hero-copy{position:relative;z-index:4;pointer-events:none;padding:5.2rem 1.6rem 0;max-width:34rem}
-.hero-copy a{pointer-events:auto}
-.hero h1{font-size:clamp(2.2rem,9.6vw,4.4rem);line-height:1.25;color:#1b1a17;white-space:nowrap}
-.hero .sub{font-family:'AbarMidFaNum-Regular',sans-serif;font-size:clamp(1.35rem,5.4vw,2rem);line-height:1.5;margin-top:.35rem;color:#23221e}
-.cta{display:inline-flex;align-items:center;gap:.6rem;margin-top:1.6rem;background:#171712;color:#fff;padding:.8rem 1.5rem;border-radius:999px;font-family:'AbarMidFaNum-Bold',sans-serif;font-size:1.02rem;line-height:1.4;transition:transform .25s,opacity .25s}
-.cta:hover{opacity:.9;transform:translateY(-1px)}
-/* mobile placement */
-.hero-fade{position:absolute;left:0;right:0;bottom:0;height:18px;z-index:3;background:linear-gradient(to bottom,rgba(250,248,245,0),var(--cream));pointer-events:none}
-.hero-copy>*{animation:fadeup 1.1s cubic-bezier(0.22,1,0.36,1) both}
-.hero-copy .sub{animation-delay:.12s}.hero-copy .cta{animation-delay:.24s}
-@keyframes fadeup{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.hero{position:relative;height:100svh;min-height:660px;background:var(--sky);overflow:hidden;color:#171712;display:flex;flex-direction:column;justify-content:space-between}
+.brand{position:absolute;top:1.35rem;right:1.5rem;z-index:6;display:inline-flex;align-items:center;gap:.45rem;font-family:'AbarMidFaNum-Bold',sans-serif;font-size:1.35rem;line-height:1;color:#171712;opacity:.92}
+.brand svg{width:20px;height:20px;flex-shrink:0}
+.hero-copy{position:relative;z-index:5;padding:4.6rem 1.5rem 0;max-width:36rem}
+.hero h1{font-size:clamp(2.2rem,8.8vw,3.65rem);line-height:1.22;color:#171712}
+.hero .sub{font-family:'AbarMidFaNum-Regular',sans-serif;font-size:clamp(1.22rem,4.7vw,1.72rem);line-height:1.55;margin-top:.4rem;color:#1d2730}
+.cta{display:inline-flex;align-items:center;justify-content:space-between;gap:1.2rem;margin-top:1.55rem;background:#171712;color:#fff;padding:.88rem 1.4rem;border-radius:14px;min-width:16.5rem;transition:transform .25s ease,opacity .25s ease;box-shadow:0 10px 26px -14px rgba(23,23,18,.55)}
+.cta:hover{opacity:.93;transform:translateY(-1px)}
+.cta-text{display:flex;flex-direction:column;text-align:right;line-height:1.35}
+.cta-main{font-family:'AbarMidFaNum-Bold',sans-serif;font-size:1.04rem;color:#fff}
+.cta-sub{font-family:'AbarMidFaNum-Regular',sans-serif;font-size:.82rem;color:rgba(255,255,255,.72);margin-top:.1rem}
+.cta-arr{font-size:1.1rem;opacity:.85}
+.hero-links{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem;margin-top:.85rem;font-size:.86rem;color:#1f303c}
+.hero-links a,.hero-links button{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:3px;opacity:.82;cursor:pointer;transition:opacity .2s}
+.hero-links a:hover,.hero-links button:hover{opacity:1}
+.hero-links .dot{opacity:.45}
 
-@media(prefers-reduced-motion:reduce){.art .rise,.art .sway,.hero-copy>*{animation:none}}
+/* Blooming crocus video stage */
+.bloom-stage{position:relative;z-index:2;width:100%;height:56svh;min-height:320px;margin-top:auto;pointer-events:none;overflow:hidden;will-change:transform;-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 10%);mask-image:linear-gradient(to bottom,transparent 0%,#000 10%)}
+.bloom-rise{position:absolute;inset:0;transform:translateY(16%);animation:bloomRise 1.35s cubic-bezier(0.22,1,0.36,1) .05s forwards}
+.bloom-video,.bloom-fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:14% bottom;display:block;pointer-events:none}
+.bloom-fallback{display:none}
+
+.hero-copy>*{animation:fadeup 1.05s cubic-bezier(0.22,1,0.36,1) both}
+.hero-copy .sub{animation-delay:.12s}
+.hero-copy .cta{animation-delay:.22s}
+.hero-copy .hero-links{animation-delay:.32s}
+@keyframes fadeup{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes bloomRise{from{transform:translateY(16%)}to{transform:translateY(0)}}
+
 @media(min-width:900px){
-  .brand{top:1.8rem;right:3rem;font-size:1.7rem}
-  .hero-copy{position:absolute;right:5vw;top:42%;transform:translateY(-50%);padding:0;max-width:30rem;text-align:right}
-  .hero-fade{height:22px}
+  .hero{display:block;min-height:680px}
+  .brand{top:1.9rem;right:3.2rem;font-size:1.55rem}
+  .brand svg{width:22px;height:22px}
+  .hero-copy{position:absolute;right:5.2vw;top:44%;transform:translateY(-50%);padding:0;max-width:35rem;text-align:right}
+  .hero h1{white-space:nowrap}
+  .cta{min-width:17.5rem}
+  .bloom-stage{position:absolute;inset:0;height:100%;min-height:0;margin:0;-webkit-mask-image:none;mask-image:none}
+  .bloom-video,.bloom-fallback{object-position:left bottom}
 }
 
 /* ---------- sections ---------- */
@@ -135,13 +141,15 @@ footer.risheh-footer .lab-foot a{color:#A8231B;text-decoration:underline}
 
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .rise,.sway,.hero-copy>*{animation:none!important}
+  .bloom-rise,.hero-copy>*{animation:none!important;transform:none!important}
+  .bloom-video{display:none!important}
+  .bloom-fallback{display:block!important}
   .reveal{opacity:1;transform:none;transition:none}
 }
 </style>
 <link rel="canonical" href="https://myrisheh.com/welcome/">
 <link rel="icon" type="image/png" href="/favicon.png">
-<meta name="theme-color" content="#8ECBE8">
+<meta name="theme-color" content="#7DBFDD">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fa_IR">
 <meta property="og:site_name" content="ریشه">
@@ -155,17 +163,41 @@ footer.risheh-footer .lab-foot a{color:#A8231B;text-decoration:underline}
 <body>
 
 <header class="hero">
-  <a class="brand" href="/" aria-label="ریشه، صفحه‌ی اصلی">ریشه</a>
+  <a class="brand" href="/" aria-label="ریشه، صفحه‌ی اصلی">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 20V11"/>
+      <path d="M12 11C9.5 11 7 8.5 7 5.5C9.5 5.5 11.2 7.2 12 9.5C12.8 7.2 14.5 5.5 17 5.5C17 8.5 14.5 11 12 11Z"/>
+      <path d="M12 10.5C10.5 7.5 10.8 4.2 12 2.5C13.2 4.2 13.5 7.5 12 10.5Z"/>
+    </svg>
+    <span>ریشه</span>
+  </a>
   <div class="hero-copy">
     <h1>خوش آمدید به ریشه</h1>
     <p class="sub">بیایید امروز یک طعم جدید کشف کنیم</p>
-    <a class="cta" href="#story">شروع تجربه <span aria-hidden="true">↓</span></a>
+    <a class="cta" href="#story">
+      <span class="cta-text">
+        <span class="cta-main">شروع تجربه</span>
+        <span class="cta-sub">راهنمای دم‌کردن دمنوش سه گل</span>
+      </span>
+      <span class="cta-arr" aria-hidden="true">↓</span>
+    </a>
+    <div class="hero-links">
+      <a href="#timer">تایمر ۱۰ دقیقه</a>
+      <span class="dot" aria-hidden="true">·</span>
+      <a href="#club">کلاب ریشه</a>
+      <span class="dot" aria-hidden="true">·</span>
+      <button id="replayBloom" type="button">شکوفایی دوباره</button>
+    </div>
   </div>
-  <div class="art" aria-hidden="true">
-    <div class="rise bg"><img src="assets/dessn-bg.webp" alt="" width="1466" height="972"></div>
-    <div class="rise fg"><div class="sway"><img src="assets/dessn-fg-main.webp" alt="" width="1466" height="972"></div></div>
+  <div class="bloom-stage" aria-hidden="true">
+    <div class="bloom-rise" id="bloomRise">
+      <video class="bloom-video" id="bloomVideo" autoplay muted playsinline preload="auto" poster="assets/crocus-start.webp">
+        <source src="assets/crocus-bloom.mp4" type="video/mp4">
+        <source src="assets/crocus-bloom.webm" type="video/webm">
+      </video>
+      <img class="bloom-fallback" src="assets/crocus-end.webp" alt="" width="1600" height="1000">
+    </div>
   </div>
-  <div class="hero-fade" aria-hidden="true"></div>
 </header>
 
 <main>
@@ -302,6 +334,33 @@ fetch(f.action,{method:'POST',mode:'no-cors',body:new FormData(f)}).finally(()=>
   start.addEventListener('click',()=>{if(state==='running'){tick();if(state==='done')return;clearInterval(iv);iv=null;state='paused';start.textContent='ادامه'}else if(state!=='done'){run()}});
   reset.addEventListener('click',()=>{clearInterval(iv);iv=null;left=TOTAL;state='idle';start.disabled=false;start.style.opacity=1;start.textContent='شروع تایمر ۱۰ دقیقه';box.classList.remove('finished');render()});
   render();
+})();
+
+// Blooming hero video playback + replay control
+(function(){
+  const vid = document.getElementById('bloomVideo');
+  const rise = document.getElementById('bloomRise');
+  const btn = document.getElementById('replayBloom');
+  if(!vid) return;
+  const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduced) return;
+  const showBtn = () => btn && btn.classList.add('show');
+  vid.addEventListener('ended', showBtn);
+  setTimeout(showBtn, 3200);
+  const tryPlay = () => { const p = vid.play(); if(p && p.catch) p.catch(()=>{}); };
+  if(vid.readyState >= 2) tryPlay(); else vid.addEventListener('canplay', tryPlay, {once:true});
+  if(btn){
+    btn.addEventListener('click', () => {
+      btn.classList.remove('show');
+      if(rise){
+        rise.style.animation = 'none';
+        void rise.offsetWidth;
+        rise.style.animation = '';
+      }
+      vid.currentTime = 0;
+      tryPlay();
+    });
+  }
 })();
 </script>
 </body>
