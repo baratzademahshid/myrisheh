@@ -73,6 +73,26 @@ h3{font-size:1.35rem;color:var(--plum)}
 p+p{margin-top:1rem}
 .lead-end{font-family:'AbarMidFaNum-Bold',sans-serif;color:var(--plum);font-size:1.2rem}
 .story{background:var(--cream);padding-top:3.4rem}
+.field-band{
+  position:relative;
+  background:
+    linear-gradient(180deg, rgba(28,16,34,.54) 0%, rgba(28,16,34,.66) 100%),
+    url('assets/saffron-field-bg.webp') center 52%/cover no-repeat;
+  padding:5.4rem 0;
+  color:#FFFFFF;
+}
+.field-band p{
+  color:#FFFFFF;
+  font-size:1.14rem;
+  line-height:2.15;
+  text-shadow:0 2px 14px rgba(18,8,24,.38);
+}
+.field-band p:last-child{margin-bottom:0}
+@media(max-width:640px){
+  .field-band{padding:4.2rem 0}
+  .field-band p{font-size:1.06rem}
+}
+
 
 .card{background:#FFFFFF;border:1px solid rgba(23,23,18,.1);border-radius:22px;padding:1.6rem 1.4rem;box-shadow:0 12px 32px -24px rgba(23,23,18,.22)}
 .brew{margin-top:2rem}
@@ -154,6 +174,10 @@ footer.risheh-footer .lab-foot a{color:#A8231B;text-decoration:underline}
   .bloom-fallback{display:block!important}
   .reveal{opacity:1;transform:none;transition:none}
 }
+
+.closing-line{white-space:nowrap;font-size:0.95rem;max-width:none}
+.closing-line .risheh-word{color:var(--red);font-weight:700}
+@media(max-width:760px){.closing-line{white-space:normal}}
 </style>
 <link rel="canonical" href="https://myrisheh.com/welcome/">
 <link rel="icon" type="image/png" href="/favicon.png">
@@ -216,10 +240,15 @@ footer.risheh-footer .lab-foot a{color:#A8231B;text-decoration:underline}
   </div>
 </section>
 
-<section id="flowers">
+<section class="field-band" id="flowers">
   <div class="wrap reveal">
     <p>پیش از آنکه زعفران به رشته‌های سرخ و آشنایش بدل شود، گل بنفش‌رنگی است که در سپیده‌دم پاییز از خاک سر برمی‌آورد.</p>
     <p>گل‌های مزرعه‌ی ریشه در طرق‌رود، در همان ساعت‌های نخست روز چیده می‌شوند. کلاله‌های سرخ هر گل، پس از جداشدن و خشک‌شدن، زعفرانی را می‌سازند که در بسته‌ی شما قرار دارد.</p>
+  </div>
+</section>
+
+<section id="welcome-pouch">
+  <div class="wrap reveal">
     <p>اما برای این خوشامد، سه گل کامل را دست‌نخورده نگه داشته‌ایم؛ سه گل از همان برداشت، همراه با اندکی نبات، تا این بار نه فقط رشته‌های زعفران، که خودِ گلِ آن را نیز در فنجان ببینید.</p>
 
     <div class="card brew">
@@ -296,7 +325,7 @@ footer.risheh-footer .lab-foot a{color:#A8231B;text-decoration:underline}
 
 <section class="tint" id="club">
   <div class="wrap reveal">
-    <p>این گل‌ها از خاک طرق‌رود آمده‌اند؛ از مزرعه‌ای که هر فصل، روایت تازه‌ای از زعفران در آن ریشه می‌دواند.</p>
+    <p class="closing-line">این گل‌ها از خاک طرق‌رود آمده‌اند؛ از مزرعه‌ای که هر فصل، روایت تازه‌ای از زعفران در آن <strong class="risheh-word">ریشه</strong> می‌دواند.</p>
     <div class="farm-links">
       <a class="main" href="/story.html">مزرعه‌ی ریشه کجاست؟</a>
       <a class="sec" href="/blog/karkas-terroir-saffron-aroma/">درباره‌ی اقلیم کرکس و طرق‌رود</a>
