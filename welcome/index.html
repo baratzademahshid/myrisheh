@@ -26,32 +26,14 @@ img{display:block;max-width:100%}
 /* ---------- hero ---------- */
 .hero{position:relative;height:100svh;min-height:640px;background:var(--sky);overflow:hidden;color:#171712}
 .brand{position:absolute;top:1.3rem;right:1.5rem;z-index:5;font-family:'AbarMidFaNum-Bold',sans-serif;font-size:1.45rem;line-height:1;color:#171712;opacity:.9}
-.hero-copy{position:relative;z-index:4;padding:5.2rem 1.6rem 0;max-width:34rem}
+.garden-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:2;display:block}
+.hero-copy{position:relative;z-index:4;pointer-events:none;padding:5.2rem 1.6rem 0;max-width:34rem}
+.hero-copy a{pointer-events:auto}
 .hero h1{font-size:clamp(2.2rem,9.6vw,4.4rem);line-height:1.25;color:#1b1a17;white-space:nowrap}
 .hero .sub{font-family:'AbarMidFaNum-Regular',sans-serif;font-size:clamp(1.35rem,5.4vw,2rem);line-height:1.5;margin-top:.35rem;color:#23221e}
 .cta{display:inline-flex;align-items:center;gap:.6rem;margin-top:1.6rem;background:#171712;color:#fff;padding:.8rem 1.5rem;border-radius:999px;font-family:'AbarMidFaNum-Bold',sans-serif;font-size:1.02rem;line-height:1.4;transition:transform .25s,opacity .25s}
 .cta:hover{opacity:.9;transform:translateY(-1px)}
-.garden{position:absolute;inset:auto 0 0 0;height:52%;z-index:2;pointer-events:none}
-.garden{-webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - 64px),transparent 100%);mask-image:linear-gradient(to bottom,#000 calc(100% - 64px),transparent 100%)}
-.layer{position:absolute;bottom:-2px;transform-origin:50% 100%;will-change:transform}
-.layer img{width:100%;height:auto}
-.rise{animation:rise 1.5s cubic-bezier(0.22,1,0.36,1) both}
-.sway{transform-origin:50% 100%;animation:sway 7s ease-in-out infinite alternate}
-@keyframes rise{from{transform:translateY(105%)}to{transform:translateY(0)}}
-@keyframes sway{from{transform:rotate(-.7deg) translateX(-1px)}to{transform:rotate(.8deg) translateX(1px)}}
-/* silhouettes (muted dusty blue), reusing the same cut-outs via CSS mask */
-.sil{position:absolute;bottom:-2px;background:#6BAED0;opacity:.55;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-position:bottom;mask-position:bottom}
-.sil-a{-webkit-mask-image:url("assets/crocus-a.webp");mask-image:url("assets/crocus-a.webp")}
-.sil-b{-webkit-mask-image:url("assets/crocus-b.webp");mask-image:url("assets/crocus-b.webp")}
-.sil-c{-webkit-mask-image:url("assets/crocus-c.webp");mask-image:url("assets/crocus-c.webp")}
 /* mobile placement */
-.l-a{right:-14%;width:62%}
-.l-b{left:-16%;width:58%}
-.l-c{left:26%;width:46%;z-index:3}
-.s-1{left:34%;width:40%;bottom:6%;opacity:.42}
-.s-2{right:36%;width:34%;bottom:10%;opacity:.38}
-.s-3{left:-4%;width:30%;bottom:14%;opacity:.32}
-.l-a .sway{animation-delay:-1s}.l-b .sway{animation-duration:8s;animation-delay:-3s}.l-c .sway{animation-duration:6.2s;animation-delay:-2s}
 .hero-fade{position:absolute;left:0;right:0;bottom:0;height:110px;z-index:1;background:linear-gradient(to bottom,rgba(250,248,245,0) 0%,rgba(250,248,245,.55) 55%,var(--cream) 100%);pointer-events:none}
 .hero-copy>*{animation:fadeup 1.1s cubic-bezier(0.22,1,0.36,1) both}
 .hero-copy .sub{animation-delay:.12s}.hero-copy .cta{animation-delay:.24s}
@@ -60,13 +42,6 @@ img{display:block;max-width:100%}
 @media(min-width:900px){
   .brand{top:1.8rem;right:3rem;font-size:1.7rem}
   .hero-copy{position:absolute;right:7vw;top:50%;transform:translateY(-72%);padding:0;max-width:36rem;text-align:right}
-  .garden{height:92%;left:0;right:auto;width:64%}
-  .l-a{right:auto;left:20%;width:46%}
-  .l-b{left:-6%;width:42%}
-  .l-c{left:auto;right:-2%;width:34%}
-  .s-1{left:52%;width:30%;bottom:8%}
-  .s-2{right:auto;left:8%;width:26%;bottom:16%}
-  .s-3{left:40%;width:22%;bottom:22%}
   .hero-fade{height:130px}
 }
 
@@ -172,14 +147,7 @@ footer.risheh-footer .lab-foot a{color:#A8231B;text-decoration:underline}
     <p class="sub">بیایید امروز یک طعم جدید کشف کنیم</p>
     <a class="cta" href="#story">شروع تجربه <span aria-hidden="true">↓</span></a>
   </div>
-  <div class="garden" aria-hidden="true">
-    <div class="sil sil-b s-3 rise" style="animation-delay:60ms"></div>
-    <div class="sil sil-a s-1 rise" style="animation-delay:60ms"></div>
-    <div class="sil sil-c s-2 rise" style="animation-delay:140ms"></div>
-    <div class="layer l-b rise" style="animation-delay:140ms"><div class="sway"><img src="assets/crocus-b.webp" alt="" width="568" height="760" decoding="async"></div></div>
-    <div class="layer l-c rise" style="animation-delay:220ms"><div class="sway"><img src="assets/crocus-c.webp" alt="" width="538" height="560" decoding="async"></div></div>
-    <div class="layer l-a rise" style="animation-delay:300ms"><div class="sway"><img src="assets/crocus-a.webp" alt="" width="563" height="760" decoding="async"></div></div>
-  </div>
+  <canvas class="garden-canvas" id="garden" aria-hidden="true"></canvas>
   <div class="hero-fade" aria-hidden="true"></div>
 </header>
 
@@ -317,6 +285,260 @@ fetch(f.action,{method:'POST',mode:'no-cors',body:new FormData(f)}).finally(()=>
   start.addEventListener('click',()=>{if(state==='running'){tick();if(state==='done')return;clearInterval(iv);iv=null;state='paused';start.textContent='ادامه'}else if(state!=='done'){run()}});
   reset.addEventListener('click',()=>{clearInterval(iv);iv=null;left=TOTAL;state='idle';start.disabled=false;start.style.opacity=1;start.textContent='شروع تایمر ۱۰ دقیقه';box.classList.remove('finished');render()});
   render();
+})();
+</script>
+<script>
+(function(){
+  const hero = document.querySelector('.hero');
+  const cv = document.getElementById('garden');
+  if (!hero || !cv) return;
+  const ctx = cv.getContext('2d');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let W = 0, H = 0, DPR = 1, plants = [], bg = [], t0 = performance.now(), running = false, raf = 0;
+  const rnd = (a, b) => a + Math.random() * (b - a);
+  const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+  const easeOut = t => 1 - Math.pow(1 - t, 3);
+  const easeBack = t => { const c = 1.4; return 1 + (c + 1) * Math.pow(t - 1, 3) + c * Math.pow(t - 1, 2); };
+
+  function resize() {
+    const r = hero.getBoundingClientRect();
+    W = r.width; H = r.height;
+    DPR = Math.min(window.devicePixelRatio || 1, 2.5);
+    cv.width = Math.round(W * DPR); cv.height = Math.round(H * DPR);
+    cv.style.width = W + 'px'; cv.style.height = H + 'px';
+    seed();
+    if (reduce) draw(99);
+  }
+
+  function makePlant(x, base, s, delay, o) {
+    o = o || {};
+    const leaves = [];
+    const n = 6 + Math.floor(Math.random() * 3);
+    for (let i = 0; i < n; i++) {
+      const side = i % 2 ? 1 : -1;
+      leaves.push({ ang: side * rnd(0.1, 0.85) + rnd(-0.08, 0.08), len: rnd(0.6, 1.05), w: rnd(2.4, 3.8), bend: rnd(0.15, 0.45) * side, tone: Math.random(), front: i >= n - 2 });
+    }
+    leaves.sort((a, b) => Math.abs(b.ang) - Math.abs(a.ang));
+    return {
+      x, base, s, delay,
+      h: o.h || rnd(0.8, 1.15),
+      lean: o.lean != null ? o.lean : rnd(-0.22, 0.22),
+      open: o.open != null ? o.open : (Math.random() < 0.22 ? rnd(0.15, 0.4) : rnd(0.75, 1)),
+      leaves, phase: rnd(0, Math.PI * 2), speed: rnd(0.55, 0.9),
+      hue: Math.random(), depth: o.depth || 0, sil: !!o.sil
+    };
+  }
+
+  function seed() {
+    plants = []; bg = [];
+    const mobile = W < 900;
+    const S = mobile ? clamp(W / 390, 0.8, 1.2) * 215 : clamp(H / 800, 0.85, 1.25) * 270;
+    const span = mobile ? W : W * 0.66;
+    // background silhouette layer (muted blue, deeper, smaller)
+    const nb = mobile ? 9 : 11;
+    for (let i = 0; i < nb; i++) {
+      const x = (i + 0.5) / nb * span + rnd(-span / nb * 0.35, span / nb * 0.35);
+      bg.push(makePlant(x, H + rnd(0, 10) - S * rnd(0.08, 0.22), S * rnd(0.55, 0.8), rnd(0, 0.5), { sil: true, h: rnd(0.7, 1.05) }));
+    }
+    // foreground bed
+    const nf = mobile ? 8 : 10;
+    for (let i = 0; i < nf; i++) {
+      const x = (i + 0.5) / nf * span + rnd(-span / nf * 0.3, span / nf * 0.3);
+      const front = i % 2 === 0;
+      bg.length;
+      plants.push(makePlant(x, H + rnd(4, 26), S * (front ? rnd(0.95, 1.15) : rnd(0.72, 0.9)), 0.15 + i * 0.11 + rnd(0, 0.12), { depth: front ? 1 : 0 }));
+    }
+    plants.sort((a, b) => a.depth - b.depth || a.s - b.s);
+  }
+
+  // ---------- drawing ----------
+  function leaf(p, L, g, sway, pal) {
+    const len = p.s * 0.8 * L.len * g;
+    if (len < 1) return;
+    const a = L.ang + sway * 0.6;
+    const w = L.w * p.s / 150 * 1.9;
+    ctx.save();
+    ctx.rotate(a);
+    const bend = L.bend * len * 0.35;
+    const grd = ctx.createLinearGradient(0, 0, 0, -len);
+    grd.addColorStop(0, pal.leafBase); grd.addColorStop(1, pal.leafTip);
+    ctx.fillStyle = grd;
+    ctx.beginPath();
+    ctx.moveTo(-w * 0.5, 0);
+    ctx.quadraticCurveTo(-w * 0.55 + bend * 0.4, -len * 0.55, bend, -len);
+    ctx.quadraticCurveTo(w * 0.55 + bend * 0.4, -len * 0.55, w * 0.5, 0);
+    ctx.closePath();
+    ctx.fill();
+    if (!pal.sil) {
+      ctx.strokeStyle = 'rgba(226,240,200,.55)';
+      ctx.lineWidth = Math.max(0.6, w * 0.22);
+      ctx.beginPath();
+      ctx.moveTo(0, -len * 0.05);
+      ctx.quadraticCurveTo(bend * 0.4, -len * 0.55, bend, -len * 0.92);
+      ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  function petal(len, wid, ang, fill, stroke) {
+    ctx.save();
+    ctx.rotate(ang);
+    ctx.beginPath();
+    ctx.moveTo(0, 0);
+    ctx.bezierCurveTo(-wid * 0.95, -len * 0.28, -wid * 0.8, -len * 0.82, 0, -len);
+    ctx.bezierCurveTo(wid * 0.8, -len * 0.82, wid * 0.95, -len * 0.28, 0, 0);
+    ctx.closePath();
+    ctx.fillStyle = fill;
+    ctx.fill();
+    if (stroke) {
+      ctx.strokeStyle = stroke; ctx.lineWidth = Math.max(0.5, len * 0.012);
+      for (let k = -1; k <= 1; k++) {
+        ctx.beginPath();
+        ctx.moveTo(k * wid * 0.12, -len * 0.18);
+        ctx.quadraticCurveTo(k * wid * 0.45, -len * 0.55, k * wid * 0.3, -len * 0.86);
+        ctx.stroke();
+      }
+    }
+    ctx.restore();
+  }
+
+  function petalFill(p, len, inner, pal) {
+    if (pal.sil) return pal.silFill;
+    const g = ctx.createLinearGradient(0, 0, 0, -len);
+    if (inner) { g.addColorStop(0, '#5E2F93'); g.addColorStop(0.5, p.hue > 0.5 ? '#8E5FC2' : '#9A6BCC'); g.addColorStop(1, '#E3D5F3'); }
+    else { g.addColorStop(0, '#3E1C66'); g.addColorStop(0.55, p.hue > 0.5 ? '#6B3FA3' : '#7547AD'); g.addColorStop(1, '#CDB6E8'); }
+    return g;
+  }
+
+  function stigmas(p, size, pal, v) {
+    if (v <= 0) return;
+    ctx.save();
+    ctx.globalAlpha *= v;
+    ctx.lineCap = 'round';
+    ctx.strokeStyle = pal.sil ? pal.silFill : '#E9B53A'; ctx.lineWidth = Math.max(1, size * 0.04);
+    [-0.2, 0.18].forEach(a => { ctx.beginPath(); ctx.moveTo(0, -size * 0.1); ctx.lineTo(Math.sin(a) * size * 0.36, -size * 0.5); ctx.stroke(); });
+    const cols = pal.sil ? [pal.silFill, pal.silFill, pal.silFill] : ['#B8221A', '#D93A1C', '#C8281E'];
+    [[-0.2, 0.5], [0.0, 0.6], [0.2, 0.5]].forEach(([a, l], i) => {
+      const L = size * l;
+      const ex = Math.sin(a) * L, ey = -size * 0.12 - Math.cos(a) * L;
+      ctx.strokeStyle = cols[i]; ctx.lineWidth = Math.max(1.4, size * 0.06);
+      ctx.beginPath(); ctx.moveTo(0, -size * 0.1); ctx.quadraticCurveTo(ex * 0.3, -size * 0.12 + ey * 0.55, ex, ey); ctx.stroke();
+      // trumpet tip
+      ctx.fillStyle = cols[i];
+      ctx.save(); ctx.translate(ex, ey); ctx.rotate(a);
+      ctx.beginPath(); ctx.moveTo(-size * 0.03, size * 0.04); ctx.lineTo(size * 0.03, size * 0.04); ctx.lineTo(size * 0.065, -size * 0.07); ctx.lineTo(-size * 0.065, -size * 0.07); ctx.closePath(); ctx.fill();
+      ctx.restore();
+    });
+    ctx.restore();
+  }
+
+  function flower(p, bloom, pal) {
+    const size = p.s * 0.5;
+    const open = p.open * bloom;
+    const len = size * (0.74 + 0.26 * bloom);
+    const stroke = pal.sil ? null : 'rgba(70,32,110,.28)';
+    const backSpread = 0.42 + 0.5 * open;
+    const sideSpread = 0.2 + 0.62 * open;
+    // back petals (tall, pale inside)
+    petal(len * 0.98, size * (0.24 + 0.1 * open), -backSpread, petalFill(p, len, false, pal), stroke);
+    petal(len * 0.98, size * (0.24 + 0.1 * open), backSpread, petalFill(p, len, false, pal), stroke);
+    petal(len * 1.06, size * (0.26 + 0.1 * open), 0, petalFill(p, len, true, pal), stroke);
+    const v = bloom > 0.25 && open > 0.3 ? clamp((bloom - 0.25) / 0.6, 0, 1) * clamp((open - 0.3) / 0.4, 0, 1) : 0;
+    // side petals, spreading outward like an open cup
+    petal(len * 0.92, size * (0.25 + 0.1 * open), -sideSpread, petalFill(p, len, false, pal), stroke);
+    petal(len * 0.92, size * (0.25 + 0.1 * open), sideSpread, petalFill(p, len, true, pal), stroke);
+    // low front petal forming the cup lip
+    if (open > 0.45) {
+      ctx.save();
+      ctx.globalAlpha *= clamp((open - 0.45) / 0.3, 0, 1);
+      petal(len * 0.46, size * 0.32, 0.03, petalFill(p, len * 0.62, false, pal), stroke);
+      ctx.restore();
+    } else {
+      petal(len * 0.86, size * 0.28, 0.02, petalFill(p, len, true, pal), stroke);
+    }
+    stigmas(p, size, pal, v);
+    // tube at base
+    ctx.fillStyle = pal.sil ? pal.silFill : '#5A2E86';
+    ctx.beginPath();
+    ctx.moveTo(-size * 0.06, size * 0.14); ctx.lineTo(size * 0.06, size * 0.14); ctx.lineTo(size * 0.13, -size * 0.04); ctx.lineTo(-size * 0.13, -size * 0.04);
+    ctx.closePath(); ctx.fill();
+  }
+
+  const FG = { leafBase: '#1E5A2A', leafTip: '#3E8A3C', sil: false };
+  const MID = { leafBase: '#276B33', leafTip: '#4A9446', sil: false };
+  const SIL = { leafBase: '#6BAED0', leafTip: '#73B5D6', sil: true, silFill: '#6BAED0' };
+
+  function drawPlant(p, t, pal) {
+    const lt = t - p.delay;
+    if (lt <= 0) return;
+    const g = easeOut(clamp(lt / 1.1, 0, 1));
+    const bloom = easeBack(clamp((lt - 0.75) / 1.1, 0, 1));
+    const sway = Math.sin(t * p.speed + p.phase) * 0.035 + Math.sin(t * 0.37 + p.phase * 1.7) * 0.02;
+    ctx.save();
+    ctx.translate(p.x, p.base);
+    ctx.rotate(sway * g);
+    const lp = pal.sil ? pal : (p.depth ? FG : MID);
+    for (const L of p.leaves) if (!L.front) leaf(p, L, g, sway, lp);
+    // stem + flower
+    const stemH = p.s * 0.5 * p.h * g;
+    const lean = p.lean + sway * 1.2;
+    ctx.save();
+    ctx.rotate(lean * 0.35);
+    ctx.strokeStyle = pal.sil ? pal.silFill : '#E6E0CF';
+    ctx.lineWidth = Math.max(1.5, p.s * 0.022);
+    ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, -stemH); ctx.stroke();
+    ctx.translate(0, -stemH);
+    ctx.rotate(lean * 0.65);
+    const fs = clamp(bloom, 0, 1.08);
+    if (fs > 0.02) { ctx.scale(fs, fs); flower(p, clamp(bloom, 0, 1), pal.sil ? pal : FG); }
+    ctx.restore();
+    for (const L of p.leaves) if (L.front) leaf(p, L, g, sway, lp);
+    ctx.restore();
+  }
+
+  function draw(t) {
+    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+    ctx.clearRect(0, 0, W, H);
+    ctx.save(); ctx.globalAlpha = 0.55;
+    for (const p of bg) drawPlant(p, t, SIL);
+    ctx.restore();
+    for (const p of plants) drawPlant(p, t, FG);
+    // soft merge into the cream page
+    const fh = Math.min(90, H * 0.1);
+    const grd = ctx.createLinearGradient(0, H - fh, 0, H);
+    grd.addColorStop(0, 'rgba(250,248,245,0)'); grd.addColorStop(0.7, 'rgba(250,248,245,.35)'); grd.addColorStop(1, 'rgba(250,248,245,.92)');
+    ctx.fillStyle = grd; ctx.fillRect(0, H - fh, W, H);
+  }
+
+  function loop(now) {
+    const t = (now - t0) / 1000;
+    draw(t);
+    raf = requestAnimationFrame(loop);
+  }
+  function start() { if (reduce || running) return; running = true; raf = requestAnimationFrame(loop); }
+  function stop() { running = false; cancelAnimationFrame(raf); }
+
+  // tap / click in the lower hero plants a new crocus
+  hero.addEventListener('pointerdown', e => {
+    if (e.target.closest('a,button')) return;
+    const r = hero.getBoundingClientRect();
+    const x = e.clientX - r.left, y = e.clientY - r.top;
+    if (y < H * 0.5) return;
+    const mobile = W < 900;
+    if (!mobile && x > W * 0.68) return;
+    const S = mobile ? clamp(W / 390, 0.8, 1.2) * 215 : clamp(H / 800, 0.85, 1.25) * 270;
+    const t = reduce ? 99 : (performance.now() - t0) / 1000;
+    const p = makePlant(x, Math.max(y, H * 0.78) + rnd(0, 10), S * rnd(0.8, 1.05), t, { depth: 1 });
+    plants.push(p);
+    if (plants.length > 26) plants.shift();
+    if (reduce) draw(99);
+  });
+
+  let rt;
+  window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(resize, 150); });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) stop(); else start(); });
+  resize();
+  start();
 })();
 </script>
 </body>
