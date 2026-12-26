@@ -14,7 +14,7 @@
 <style>
 @font-face{font-family:"AbarMidFaNum-Regular";src:url("/fonts/AbarMidFaNum-Regular.woff2") format("woff2"),url("/fonts/AbarMidFaNum-Regular.woff") format("woff");font-display:swap}
 @font-face{font-family:"AbarMidFaNum-Bold";src:url("/fonts/AbarMidFaNum-Bold.woff2") format("woff2"),url("/fonts/AbarMidFaNum-Bold.woff") format("woff");font-display:swap}
-:root{--sky:#7DBFDD;--cream:#FAF8F5;--paper:#FFFDFB;--plum:#2E1538;--plum2:#4A2559;--red:#A8231B;--gold:#b98a3b;--ink:#3A2442;--muted:#6d5f72}
+:root{--sky:#7DBFDD;--cream:#FFFFFF;--paper:#FFFFFF;--plum:#2E1538;--plum2:#4A2559;--red:#A8231B;--gold:#b98a3b;--ink:#3A2442;--muted:#6d5f72}
 *{box-sizing:border-box;margin:0;padding:0;letter-spacing:0}
 html{scroll-behavior:smooth}
 body{font-family:'AbarMidFaNum-Regular',sans-serif;font-weight:400;background:var(--cream);color:var(--ink);font-size:1.08rem;line-height:2.05;-webkit-font-smoothing:antialiased}
@@ -66,7 +66,7 @@ img{display:block;max-width:100%}
 }
 
 /* ---------- sections ---------- */
-section{padding:4.6rem 0}
+section{padding:4.2rem 0}section+section{border-top:1px solid rgba(23,23,18,.06)}
 .eyebrow{display:block;font-family:'AbarMidFaNum-Bold',sans-serif;font-size:.92rem;color:var(--gold);margin-bottom:.5rem}
 h2{font-size:clamp(1.9rem,6.5vw,2.6rem);color:var(--plum);margin-bottom:1.1rem}
 h3{font-size:1.35rem;color:var(--plum)}
@@ -74,22 +74,30 @@ p+p{margin-top:1rem}
 .lead-end{font-family:'AbarMidFaNum-Bold',sans-serif;color:var(--plum);font-size:1.2rem}
 .story{background:var(--cream);padding-top:3.4rem}
 
-.card{background:var(--paper);border:1px solid rgba(185,138,59,.28);border-radius:22px;padding:1.6rem 1.4rem;box-shadow:0 10px 30px -22px rgba(46,21,56,.35)}
-.brew{margin-top:2rem;border-top:4px solid var(--gold)}
+.card{background:#FFFFFF;border:1px solid rgba(23,23,18,.1);border-radius:22px;padding:1.6rem 1.4rem;box-shadow:0 12px 32px -24px rgba(23,23,18,.22)}
+.brew{margin-top:2rem}
 .brew h3{margin-bottom:.6rem}
 .steps{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.4rem}
-.steps li{background:#FBF3E4;color:#6b4d17;border:1px solid rgba(185,138,59,.35);border-radius:999px;padding:.25rem .9rem;font-size:.95rem;line-height:1.8}
-.timer{border-top:1px dashed rgba(185,138,59,.4);padding-top:1.3rem;text-align:center}
-.time{font-family:'AbarMidFaNum-Bold',sans-serif;font-size:3.6rem;line-height:1.2;color:var(--plum);font-variant-numeric:tabular-nums}
-.bar{height:6px;border-radius:99px;background:rgba(185,138,59,.18);overflow:hidden;margin:.6rem 0 1.2rem}
-.bar i{display:block;height:100%;width:0;background:linear-gradient(to left,var(--gold),var(--red));border-radius:99px;transition:width .5s linear}
+.steps li{background:#F6F6F7;color:#2E1538;border:1px solid rgba(46,21,56,.12);border-radius:999px;padding:.25rem .9rem;font-size:.95rem;line-height:1.8}
+.timer{border-top:1px solid rgba(23,23,18,.08);padding-top:1.6rem;text-align:center}
+.ring-wrap{position:relative;width:206px;height:206px;margin:0 auto 1.35rem}
+.ring-svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring-bg{fill:none;stroke:#ECEAE6;stroke-width:8}
+.ring-fg{fill:none;stroke:url(#rishehRingGrad);stroke-width:8;stroke-linecap:round;transition:stroke-dashoffset .45s linear}
+.ring-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.2rem}
+.time{font-family:'AbarMidFaNum-Bold',sans-serif;font-size:2.95rem;line-height:1.1;color:var(--plum);font-variant-numeric:tabular-nums}
+.tstatus{font-size:.88rem;color:var(--muted);line-height:1.4}
 .tbtns{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
-.btn{font-family:'AbarMidFaNum-Bold',sans-serif;font-size:1.02rem;border:0;border-radius:999px;padding:.75rem 1.6rem;cursor:pointer;line-height:1.5}
+.btn{font-family:'AbarMidFaNum-Bold',sans-serif;font-size:1rem;border:0;border-radius:999px;padding:.68rem 1.55rem;cursor:pointer;line-height:1.5;transition:background .2s,border-color .2s,transform .15s}
+.btn:active{transform:scale(.98)}
 .btn-main{background:var(--red);color:#fff}
-.btn-ghost{background:transparent;color:var(--plum);border:1px solid rgba(46,21,56,.25)}
-.done{display:none;margin-top:1rem;font-family:'AbarMidFaNum-Bold',sans-serif;color:var(--red);font-size:1.2rem}
+.btn-main:hover{background:#7e1913}
+.btn-ghost{background:#fff;color:var(--plum);border:1px solid rgba(46,21,56,.22)}
+.btn-ghost:hover{border-color:var(--plum)}
+.done{display:none;margin-top:1rem;font-family:'AbarMidFaNum-Bold',sans-serif;color:var(--red);font-size:1.12rem}
 .timer.finished .done{display:block}
 .timer.finished .time{color:var(--red)}
+.timer.finished .tstatus{color:var(--red)}
 
 .linkcard{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-top:1.6rem;padding:1rem 1.2rem;border-radius:16px;background:#fff;border:1px solid rgba(46,21,56,.1);transition:border-color .25s,transform .25s}
 .linkcard:hover{border-color:rgba(168,35,27,.45);transform:translateY(-1px)}
@@ -97,16 +105,16 @@ p+p{margin-top:1rem}
 .linkcard span.t{font-family:'AbarMidFaNum-Bold',sans-serif;color:var(--plum);font-size:1.08rem}
 .linkcard .arr{color:var(--red);font-size:1.3rem;line-height:1}
 
-.quote{margin:0 0 1.4rem;padding:1.2rem 1.4rem;border-right:4px solid var(--red);background:#F6EEF7;border-radius:14px 0 0 14px}
+.quote{margin:0 0 1.6rem;padding:.9rem 1.3rem;border-right:3px solid var(--red);background:#FAF9FB;border-radius:12px 0 0 12px}
 .quote p{font-family:'AbarMidFaNum-Bold',sans-serif;font-size:1.7rem;color:var(--plum);line-height:1.5}
 .quote cite{display:block;font-style:normal;color:var(--muted);margin-top:.3rem;font-size:.98rem}
-.tint{background:#F4F0EA}
+.tint{background:#FFFFFF;border-top:1px solid rgba(23,23,18,.07)}
 
 .cat{margin-top:2.2rem}
 .cat h3{font-size:1.3rem}
 .cat .cat-desc{color:var(--muted);margin:.3rem 0 1rem}
 .blends{display:grid;gap:.9rem}
-.blend{background:var(--paper);border:1px solid rgba(46,21,56,.09);border-radius:18px;padding:1.1rem 1.2rem}
+.blend{background:#FAFAFB;border:1px solid rgba(23,23,18,.08);border-radius:18px;padding:1.1rem 1.2rem}
 .blend h4{font-size:1.2rem;color:var(--red);margin-bottom:.2rem}
 .cat.two .blend h4{color:var(--plum2)}
 @media(min-width:720px){.blends{grid-template-columns:1fr 1fr}}
@@ -203,8 +211,6 @@ footer.risheh-footer .lab-foot a{color:#A8231B;text-decoration:underline}
 <main>
 <section class="story" id="story">
   <div class="wrap reveal">
-    <span class="eyebrow">رسم مهمان‌نوازی</span>
-    <h2>شما مهمان ریشه‌اید</h2>
     <p>در فرهنگ ایران از دیرباز وقتی مهمان عزیزی از راه می‌رسید، نوشیدنی زعفرانی پیش رویش می‌گذاشتند؛ در جام بلورین شربت یا در استکان کمرباریک چای. تقسیم این ادویه‌ی ارزشمند در جام دیگری، نشانه‌ی بی‌کلامِ گرامیداشت مهمان بود.</p>
     <p class="lead-end">امروز، شما مهمان ریشه‌اید و این کیسه‌ی کوچک، خوشامد ما به شماست.</p>
   </div>
@@ -212,8 +218,6 @@ footer.risheh-footer .lab-foot a{color:#A8231B;text-decoration:underline}
 
 <section id="flowers">
   <div class="wrap reveal">
-    <span class="eyebrow">سه گل کامل</span>
-    <h2>از گل بنفش تا فنجان شما</h2>
     <p>پیش از آنکه زعفران به رشته‌های سرخ و آشنایش بدل شود، گل بنفش‌رنگی است که در سپیده‌دم پاییز از خاک سر برمی‌آورد.</p>
     <p>گل‌های مزرعه‌ی ریشه در طرق‌رود، در همان ساعت‌های نخست روز چیده می‌شوند. کلاله‌های سرخ هر گل، پس از جداشدن و خشک‌شدن، زعفرانی را می‌سازند که در بسته‌ی شما قرار دارد.</p>
     <p>اما برای این خوشامد، سه گل کامل را دست‌نخورده نگه داشته‌ایم؛ سه گل از همان برداشت، همراه با اندکی نبات، تا این بار نه فقط رشته‌های زعفران، که خودِ گلِ آن را نیز در فنجان ببینید.</p>
@@ -227,10 +231,25 @@ footer.risheh-footer .lab-foot a{color:#A8231B;text-decoration:underline}
         <li>۳. ۱۰ دقیقه دم‌کشیدن</li>
       </ol>
       <div class="timer" id="timer">
-        <div class="time" id="time" role="timer" aria-live="off">۱۰:۰۰</div>
-        <div class="bar" aria-hidden="true"><i id="prog"></i></div>
+        <div class="ring-wrap">
+          <svg class="ring-svg" viewBox="0 0 200 200" aria-hidden="true">
+            <defs>
+              <linearGradient id="rishehRingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#A8231B"/>
+                <stop offset="55%" stop-color="#C86A1F"/>
+                <stop offset="100%" stop-color="#D49A3A"/>
+              </linearGradient>
+            </defs>
+            <circle class="ring-bg" cx="100" cy="100" r="86"/>
+            <circle class="ring-fg" id="ringFg" cx="100" cy="100" r="86" stroke-dasharray="540.35" stroke-dashoffset="540.35"/>
+          </svg>
+          <div class="ring-center">
+            <div class="time" id="time" role="timer" aria-live="off">۱۰:۰۰</div>
+            <div class="tstatus" id="tstatus">آماده‌ی دم‌کردن</div>
+          </div>
+        </div>
         <div class="tbtns">
-          <button class="btn btn-main" id="tstart" type="button">شروع تایمر ۱۰ دقیقه</button>
+          <button class="btn btn-main" id="tstart" type="button">شروع تایمر</button>
           <button class="btn btn-ghost" id="treset" type="button">از نو</button>
         </div>
         <p class="done" id="tdone" aria-live="polite">دمنوش شما آماده است — نوش جان!</p>
@@ -243,12 +262,6 @@ footer.risheh-footer .lab-foot a{color:#A8231B;text-decoration:underline}
 
 <section class="tint" id="medicine">
   <div class="wrap reveal">
-    <span class="eyebrow">طب ایرانی و پژوهش امروز</span>
-    <h2>زعفران در نگاه طب کهن</h2>
-    <blockquote class="quote">
-      <p>«مقوّی قلب و مفرّح»</p>
-      <cite>— ابن‌سینا، کتاب قانون</cite>
-    </blockquote>
     <p>در متون طب ایرانی، زعفران را در شمار «مفرّحات» می‌آوردند؛ ابن‌سینا در کتاب قانون از آن با تعبیر «مقوّی قلب و مفرّح» یاد می‌کند. این توصیف بخشی از نگاه طب کهن به زعفران است؛ پژوهش‌های امروز نیز خواص ضدالتهابی، کاهش خستگی فیزیکی، نشاط‌آوری و آرام‌بخشی آن را تأیید می‌کنند.</p>
     <a class="linkcard" href="/blog/saffron-and-mood/"><span><small>بیشتر بخوانید</small><span class="t">خواص تاییدشده‌ی زعفران</span></span><span class="arr" aria-hidden="true">←</span></a>
   </div>
@@ -283,8 +296,6 @@ footer.risheh-footer .lab-foot a{color:#A8231B;text-decoration:underline}
 
 <section class="tint" id="club">
   <div class="wrap reveal">
-    <span class="eyebrow">خاک طرق‌رود</span>
-    <h2>از مزرعه‌ای که روایت تازه می‌رویاند</h2>
     <p>این گل‌ها از خاک طرق‌رود آمده‌اند؛ از مزرعه‌ای که هر فصل، روایت تازه‌ای از زعفران در آن ریشه می‌دواند.</p>
     <div class="farm-links">
       <a class="main" href="/story.html">مزرعه‌ی ریشه کجاست؟</a>
@@ -322,17 +333,23 @@ document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();co
 fetch(f.action,{method:'POST',mode:'no-cors',body:new FormData(f)}).finally(()=>{f.style.display='none';document.getElementById('ok').style.display='block'})});
 
 (function(){
-  const TOTAL=600;let left=TOTAL,end=0,iv=null,state='idle';
-  const timeEl=document.getElementById('time'),prog=document.getElementById('prog'),box=document.getElementById('timer'),start=document.getElementById('tstart'),reset=document.getElementById('treset');
+  const TOTAL=600,CIRC=2*Math.PI*86;let left=TOTAL,end=0,iv=null,state='idle';
+  const timeEl=document.getElementById('time'),ring=document.getElementById('ringFg'),statusEl=document.getElementById('tstatus'),box=document.getElementById('timer'),start=document.getElementById('tstart'),reset=document.getElementById('treset');
   const fa=s=>s.replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
-  function render(){const m=Math.floor(left/60),s=left%60;timeEl.textContent=fa(String(m).padStart(2,'0')+':'+String(s).padStart(2,'0'));prog.style.width=((TOTAL-left)/TOTAL*100)+'%'}
+  function render(){
+    const m=Math.floor(left/60),s=left%60;
+    timeEl.textContent=fa(String(m).padStart(2,'0')+':'+String(s).padStart(2,'0'));
+    const ratio=(TOTAL-left)/TOTAL;
+    ring.style.strokeDashoffset=(CIRC*(1-ratio)).toFixed(2);
+    statusEl.textContent=state==='running'?'در حال دم‌کشیدن':state==='paused'?'متوقف شده':state==='done'?'آماده‌ی نوشیدن':'آماده‌ی دم‌کردن';
+  }
   function bell(){try{const C=window.AudioContext||window.webkitAudioContext;if(!C)return;const c=new C(),t=c.currentTime;
     [[880,0],[1320,.02]].forEach(([f,d])=>{const o=c.createOscillator(),g=c.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(0,t+d);g.gain.linearRampToValueAtTime(.18,t+d+.02);g.gain.exponentialRampToValueAtTime(.0001,t+d+2.2);o.connect(g).connect(c.destination);o.start(t+d);o.stop(t+d+2.3)});
     setTimeout(()=>c.close(),3000)}catch(e){}}
-  function tick(){left=Math.max(0,Math.ceil((end-Date.now())/1000));render();if(left===0){clearInterval(iv);iv=null;state='done';start.textContent='شروع تایمر ۱۰ دقیقه';start.disabled=true;start.style.opacity=.5;box.classList.add('finished');bell()}}
-  function run(){end=Date.now()+left*1000;state='running';start.textContent='توقف';clearInterval(iv);iv=setInterval(tick,250)}
-  start.addEventListener('click',()=>{if(state==='running'){tick();if(state==='done')return;clearInterval(iv);iv=null;state='paused';start.textContent='ادامه'}else if(state!=='done'){run()}});
-  reset.addEventListener('click',()=>{clearInterval(iv);iv=null;left=TOTAL;state='idle';start.disabled=false;start.style.opacity=1;start.textContent='شروع تایمر ۱۰ دقیقه';box.classList.remove('finished');render()});
+  function tick(){left=Math.max(0,Math.ceil((end-Date.now())/1000));if(left===0){clearInterval(iv);iv=null;state='done';start.textContent='شروع تایمر';start.disabled=true;start.style.opacity=.5;box.classList.add('finished');bell()}render()}
+  function run(){end=Date.now()+left*1000;state='running';start.textContent='توقف';render();clearInterval(iv);iv=setInterval(tick,250)}
+  start.addEventListener('click',()=>{if(state==='running'){tick();if(state==='done')return;clearInterval(iv);iv=null;state='paused';start.textContent='ادامه';render()}else if(state!=='done'){run()}});
+  reset.addEventListener('click',()=>{clearInterval(iv);iv=null;left=TOTAL;state='idle';start.disabled=false;start.style.opacity=1;start.textContent='شروع تایمر';box.classList.remove('finished');render()});
   render();
 })();
 
